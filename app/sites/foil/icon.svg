@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0B1924"/>
+  <!-- Mast -->
+  <path d="M31.5 14L33.5 41H29.5L31.5 14Z" fill="#38BDF8"/>
+  <!-- High-aspect front wing swept silhouette -->
+  <path d="M9 43.5C15 39 24 38 32 38C40 38 49 39 55 43.5C49.5 45.2 40.5 44.5 32 44.5C23.5 44.5 14.5 45.2 9 43.5Z" fill="#2DD4BF"/>
+  <!-- Subtle water glide line -->
+  <path d="M16 51C22 49.5 27 51.5 32 50.5C37 49.5 42 51.5 48 50" stroke="#F97316" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

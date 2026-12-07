@@ -1,0 +1,85 @@
+{
+  "id": "gong-curve-h-v3-l",
+  "slug": "gong-curve-h-v3-l",
+  "brand": "Gong",
+  "model": "Curve H V3 L",
+  "series": "Curve H V3",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Gong V3",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 479,
+  "price_complete": 1349,
+  "area_cm2": 1220,
+  "wingspan_cm": 94,
+  "aspect_ratio": 7.2,
+  "chord_cm": 16.5,
+  "profile_thickness": "medium",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 75,
+    "ideal": 82,
+    "max": 88
+  },
+  "mast_stiffness_requirement": "standard-alloy-ok",
+  "stabilizer_area_cm2": 205,
+  "available_sizes_cm2": [
+    850,
+    1020,
+    1220,
+    1450
+  ],
+  "stall_speed_kt": 6,
+  "top_speed_kt": 21,
+  "pump_glide": 7,
+  "carve_turn": 9,
+  "breach_recovery": 9,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 65,
+    "max": 105
+  },
+  "skill_levels": [
+    "beginner",
+    "intermediate"
+  ],
+  "discipline_scores": {
+    "kite": 65,
+    "wing": 92,
+    "wake": 90,
+    "prone": 86,
+    "downwind": 62,
+    "pump": 72,
+    "parawing": 78
+  },
+  "summary": "Forgiving 1220 cm² (AR 7.2) progression and wake-carving wing offering smooth low-speed lift and effortless gybes without stalling.",
+  "strengths": [
+    "Smooth, gradual takeoff ideal for learning wing gybes and tacks",
+    "Playful, forgiving carving behind surf boats and in small waves",
+    "Works cleanly on standard alloy or carbon Gong V3 masts"
+  ],
+  "tradeoffs": [
+    "Caps out earlier in strong wind than Fluid H or Veloce H",
+    "Modest flat-water pump glide"
+  ],
+  "ideal_for": "Progressing wing foilers, wake foilers, and everyday cruisers",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Gong%20Curve%20H%20V3%20L%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Gong%20Curve%20H%20V3%20L%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/gong-curve-h-v3-l.webp",
+    "photo_aspect": "transparent",
+    "photo_source_url": "https://www.gong-galaxy.com/products/gong-foil-front-wing-curve-h-fg",
+    "photo_alt": "Gong Curve H V3 L hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

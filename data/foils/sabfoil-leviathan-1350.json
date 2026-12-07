@@ -1,0 +1,86 @@
+{
+  "id": "sabfoil-leviathan-1350",
+  "slug": "sabfoil-leviathan-1350",
+  "brand": "Sabfoil",
+  "model": "Leviathan 1350",
+  "series": "Leviathan",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Sabfoil Kraken",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 949,
+  "price_complete": 2299,
+  "area_cm2": 1864,
+  "wingspan_cm": 135,
+  "aspect_ratio": 9.8,
+  "chord_cm": 17,
+  "profile_thickness": "thick",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 73,
+    "ideal": 73,
+    "max": 83
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 195,
+  "available_sizes_cm2": [
+    1550,
+    1864,
+    2150,
+    2400
+  ],
+  "stall_speed_kt": 5,
+  "top_speed_kt": 17,
+  "pump_glide": 10,
+  "carve_turn": 5,
+  "breach_recovery": 7,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 65,
+    "max": 130
+  },
+  "skill_levels": [
+    "beginner",
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 35,
+    "wing": 80,
+    "wake": 74,
+    "prone": 42,
+    "downwind": 80,
+    "pump": 100,
+    "parawing": 70
+  },
+  "summary": "Dedicated 1864 cm² (135 cm span) flat-water dock-start and perpetual-pump icon with massive low-speed lift and effortless glide cadence.",
+  "strengths": [
+    "One of the easiest wings on earth for learning and extending dock starts",
+    "Ultra-low 5 kt stall speed keeps you flying on minimal leg effort",
+    "Quick-release Kraken mast ecosystem"
+  ],
+  "tradeoffs": [
+    "135 cm span turns slowly and is strictly for flat water or tiny ripples",
+    "Needs a stiff 73-83 cm carbon mast"
+  ],
+  "ideal_for": "Dock-start pump foilers, flat-water endurance riders, and ultra-lightwind heavy wingers",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Sabfoil%20Leviathan%201350%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Sabfoil%20Leviathan%201350%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/sabfoil-leviathan-1350.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.silentsports.com/products/sabfoil-leviathan-pro-1360",
+    "photo_alt": "Sabfoil Leviathan 1350 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

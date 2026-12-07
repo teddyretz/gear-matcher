@@ -1,0 +1,87 @@
+{
+  "id": "f-one-eagle-990",
+  "slug": "f-one-eagle-990",
+  "brand": "F-One",
+  "model": "Eagle 990",
+  "series": "Eagle",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "F-One Titan",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 979,
+  "price_complete": 2399,
+  "area_cm2": 990,
+  "wingspan_cm": 97,
+  "aspect_ratio": 9.5,
+  "chord_cm": 12.8,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 80,
+    "ideal": 85,
+    "max": 95
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 165,
+  "available_sizes_cm2": [
+    690,
+    790,
+    890,
+    990,
+    1090,
+    1290
+  ],
+  "stall_speed_kt": 7.4,
+  "top_speed_kt": 27,
+  "pump_glide": 10,
+  "carve_turn": 8,
+  "breach_recovery": 8,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 65,
+    "max": 98
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 86,
+    "wing": 95,
+    "wake": 58,
+    "prone": 82,
+    "downwind": 95,
+    "pump": 84,
+    "parawing": 92
+  },
+  "summary": "Thin-profile 9.5 AR high-speed glider engineered for effortless upwind angles, open-ocean downwind speed, and fast wing cruising.",
+  "strengths": [
+    "Razor-thin profile cuts drag for long, fast glides",
+    "Excels at high-speed upwind winging and downwind bump linking",
+    "Surprisingly friendly takeoff for a 9.5 AR wing"
+  ],
+  "tradeoffs": [
+    "Prefers flowing open-swell carves over tight pocket snaps",
+    "Demands a clean carbon mast to stay crisp at speed"
+  ],
+  "ideal_for": "Fast wing freeriders, downwinders, parawing riders, and high-speed kite foilers",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=F-One%20Eagle%20990%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=F-One%20Eagle%20990%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/f-one-eagle-990.webp",
+    "photo_aspect": "transparent",
+    "photo_source_url": "https://www.realwatersports.com/products/f-one-eagle-v2-uhm-carbon-t2-front-wing",
+    "photo_alt": "F-One Eagle 990 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "gear-matcher",
+  "description": "Unified multi-sport gear matching platform powering FindMyKite (findmykite.com) and FoilMatcher (foilmatcher.com) from a single Next.js codebase.",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "tsx --test tests/**/*.test.ts",
+    "validate": "npm run validate-kites && npm run validate-foils",
+    "validate-kites": "tsx scripts/kite/validate-kites.ts",
+    "validate-foils": "tsx scripts/foil/validate-foils.ts",
+    "prebuild": "npm run validate",
+    "check-buy-links": "tsx scripts/kite/check-buy-links.ts",
+    "process-reviews": "tsx --env-file-if-exists=.env.local scripts/kite/process-reviews.ts",
+    "ingest-review": "tsx --env-file-if-exists=.env.local scripts/kite/ingest-review.ts",
+    "ingest-independent-reviews": "tsx --env-file-if-exists=.env.local scripts/kite/ingest-independent-reviews.ts",
+    "find-candidates": "tsx scripts/kite/find-candidates.ts",
+    "search-candidates": "tsx --env-file-if-exists=.env.local scripts/kite/search-candidates.ts",
+    "bulk-ingest": "tsx scripts/kite/bulk-ingest.ts",
+    "check-links": "tsx scripts/kite/check-links.ts",
+    "add-owner-report": "tsx scripts/kite/add-owner-report.ts",
+    "fetch-used-deals": "tsx scripts/kite/fetch-used-deals.ts",
+    "seed-foils": "tsx scripts/foil/seed-foils.ts",
+    "fetch-foil-images": "tsx scripts/foil/fetch-foil-images.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.90.0",
+    "@heroui/react": "^3.2.8",
+    "@heroui/styles": "^3.2.8",
+    "@neondatabase/serverless": "^1.2.2",
+    "@vercel/analytics": "^2.0.1",
+    "next": "15.5.28",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "sharp": "^0.35.5",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^20",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^8",
+    "eslint-config-next": "15.5.28",
+    "postcss": "^8",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.19.0",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "armstrong-ma-1750",
+  "slug": "armstrong-ma-1750",
+  "brand": "Armstrong",
+  "model": "MA 1750",
+  "series": "MA",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Armstrong A+",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 999,
+  "price_complete": 2649,
+  "area_cm2": 1750,
+  "wingspan_cm": 103,
+  "aspect_ratio": 6.1,
+  "chord_cm": 20.5,
+  "profile_thickness": "thick",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 72,
+    "ideal": 79,
+    "max": 85
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 235,
+  "available_sizes_cm2": [
+    800,
+    1000,
+    1225,
+    1475,
+    1750
+  ],
+  "stall_speed_kt": 5.1,
+  "top_speed_kt": 18,
+  "pump_glide": 8,
+  "carve_turn": 7,
+  "breach_recovery": 10,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 80,
+    "max": 130
+  },
+  "skill_levels": [
+    "beginner",
+    "intermediate"
+  ],
+  "discipline_scores": {
+    "kite": 38,
+    "wing": 92,
+    "wake": 95,
+    "prone": 65,
+    "downwind": 60,
+    "pump": 86,
+    "parawing": 74
+  },
+  "summary": "Ultra-forgiving 1750 cm² (AR 6.1) light-wind wing, heavy-rider progression, and small-boat wake foil with unmatched breach recovery.",
+  "strengths": [
+    "Effortless early lift at ~5.1 kt for heavier riders and pontoon/small wakes",
+    "Class-leading tip breach recovery prevents nose-dives during learning",
+    "Direct upgrade path to MA 1225 or HA 1080 on the same Armstrong A+ mast"
+  ],
+  "tradeoffs": [
+    "Lower top speed (~18 kt) caps out in stronger wind",
+    "Heavy low-end pull in gusts above 18 kt"
+  ],
+  "ideal_for": "Heavier beginners (85-125 kg), small-wake boat foiling, and 10-13 kt light-wind winging",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Armstrong%20MA%201750%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Armstrong%20MA%201750%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/armstrong-ma-1750.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.armstrongfoils.com/products/ma-front-foil",
+    "photo_alt": "Armstrong MA 1750 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

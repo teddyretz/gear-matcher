@@ -1,0 +1,87 @@
+{
+  "id": "kt-atlas-1340",
+  "slug": "kt-atlas-1340",
+  "brand": "KT Foiling",
+  "model": "Atlas 1340",
+  "series": "Atlas",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "KT Foiling",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 1029,
+  "price_complete": 2429,
+  "area_cm2": 1340,
+  "wingspan_cm": 122,
+  "aspect_ratio": 11.1,
+  "chord_cm": 13.8,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 77,
+    "ideal": 80,
+    "max": 85
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 190,
+  "available_sizes_cm2": [
+    570,
+    680,
+    790,
+    960,
+    1130,
+    1340
+  ],
+  "stall_speed_kt": 5.7,
+  "top_speed_kt": 23,
+  "pump_glide": 10,
+  "carve_turn": 8,
+  "breach_recovery": 9,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 75,
+    "max": 120
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 38,
+    "wing": 92,
+    "wake": 58,
+    "prone": 72,
+    "downwind": 99,
+    "pump": 98,
+    "parawing": 96
+  },
+  "summary": "122 cm span AR 11.1 light-wind downwind and pump flagship engineered for early flat-water paddle-ups and long endurance glides.",
+  "strengths": [
+    "Effortless flat-water paddle-ups and dock-start pumping",
+    "Inflected wingtips stay composed when breaching rolling swell",
+    "Huge light-wind range for heavier wing and parawing riders"
+  ],
+  "tradeoffs": [
+    "122 cm span requires high-modulus carbon mast stiffness",
+    "Oversized once wind climbs past 18 kt"
+  ],
+  "ideal_for": "Downwind SUP paddle-ups, endurance pumping, and heavy-rider lightwind winging",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=KT%20Foiling%20Atlas%201340%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=KT%20Foiling%20Atlas%201340%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/kt-atlas-1340.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.greenhatkiteboarding.com/products/kt-atlas-front-wing",
+    "photo_alt": "KT Foiling Atlas 1340 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

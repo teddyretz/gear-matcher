@@ -1,0 +1,88 @@
+{
+  "id": "north-sonar-ha-850",
+  "slug": "north-sonar-ha-850",
+  "brand": "North",
+  "model": "Sonar HA 850",
+  "series": "Sonar HA",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "North Sonar",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 699,
+  "price_complete": 1945,
+  "area_cm2": 850,
+  "wingspan_cm": 92,
+  "aspect_ratio": 10,
+  "chord_cm": 11.6,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 80,
+    "ideal": 85,
+    "max": 95
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 145,
+  "available_sizes_cm2": [
+    550,
+    650,
+    750,
+    850,
+    1050,
+    1250,
+    1450
+  ],
+  "stall_speed_kt": 8.1,
+  "top_speed_kt": 29,
+  "pump_glide": 9,
+  "carve_turn": 8,
+  "breach_recovery": 7,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 58,
+    "max": 92
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 97,
+    "wing": 93,
+    "wake": 58,
+    "prone": 78,
+    "downwind": 90,
+    "pump": 72,
+    "parawing": 88
+  },
+  "summary": "Fast AR 10.0 speed-cruiser built for upwind kite foiling, high-wind winging, and fast downwind swell runs.",
+  "strengths": [
+    "Blistering top-end speed and locked-in upwind kite tracking",
+    "Minimal drag lets you cruise comfortably past 25 kt",
+    "Pairs seamlessly with HA 1050 or SF 1230 on one Sonar mast"
+  ],
+  "tradeoffs": [
+    "Higher stall speed than the SF series",
+    "Prefers drawn-out carves over tight pocket snaps"
+  ],
+  "ideal_for": "Fast kite foilers, strong-wind wing freeriders, and speed-oriented downwinders",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=North%20Sonar%20HA%20850%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=North%20Sonar%20HA%20850%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/north-sonar-ha-850.webp",
+    "photo_aspect": "transparent",
+    "photo_source_url": "https://northkb.com/products/sonar-ha850-front-wing",
+    "photo_alt": "North Sonar HA 850 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

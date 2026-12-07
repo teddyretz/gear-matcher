@@ -1,0 +1,85 @@
+{
+  "id": "lift-180-hax",
+  "slug": "lift-180-hax",
+  "brand": "Lift",
+  "model": "180 HA-X",
+  "series": "HA-X",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Lift M2",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 945,
+  "price_complete": 2345,
+  "area_cm2": 1161,
+  "wingspan_cm": 112,
+  "aspect_ratio": 10.8,
+  "chord_cm": 13,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 76,
+    "ideal": 82,
+    "max": 86
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 175,
+  "available_sizes_cm2": [
+    774,
+    968,
+    1161,
+    1420
+  ],
+  "stall_speed_kt": 6.3,
+  "top_speed_kt": 25,
+  "pump_glide": 10,
+  "carve_turn": 8,
+  "breach_recovery": 8,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 72,
+    "max": 110
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 52,
+    "wing": 94,
+    "wake": 65,
+    "prone": 84,
+    "downwind": 98,
+    "pump": 94,
+    "parawing": 95
+  },
+  "summary": "High-efficiency 1161 cm² (180 in², AR 10.8) downwind, light-wind wing, and flat-water pump specialist inside the Lift M2 ecosystem.",
+  "strengths": [
+    "Effortless paddle-ups and long open-ocean bump connections",
+    "Strong flat-water dock-start glide for intermediate-plus pumpers",
+    "Great light-wind wing companion to Lift 150 Surf V2"
+  ],
+  "tradeoffs": [
+    "112 cm span requires Lift M2 carbon mast stiffness",
+    "Less agile in tight surf pockets than 150 Vario"
+  ],
+  "ideal_for": "Downwind SUP, pump foiling, parawing, and light-wind winging on Lift M2",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Lift%20180%20HA-X%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Lift%20180%20HA-X%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/lift-180-hax.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.houstonkiteboarding.com/products/lift-180-high-aspect-x-front-wing",
+    "photo_alt": "Lift 180 HA-X hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

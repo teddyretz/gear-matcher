@@ -1,0 +1,87 @@
+{
+  "id": "armstrong-ma-800",
+  "slug": "armstrong-ma-800",
+  "brand": "Armstrong",
+  "model": "MA 800",
+  "series": "MA",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Armstrong A+",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 749,
+  "price_complete": 2149,
+  "area_cm2": 800,
+  "wingspan_cm": 76.5,
+  "aspect_ratio": 7.2,
+  "chord_cm": 13.8,
+  "profile_thickness": "medium",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 79,
+    "ideal": 85,
+    "max": 93
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 180,
+  "available_sizes_cm2": [
+    625,
+    800,
+    1000,
+    1225,
+    1475,
+    1750
+  ],
+  "stall_speed_kt": 9,
+  "top_speed_kt": 26,
+  "pump_glide": 7,
+  "carve_turn": 10,
+  "breach_recovery": 10,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 55,
+    "max": 90
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 95,
+    "wing": 90,
+    "wake": 82,
+    "prone": 88,
+    "downwind": 55,
+    "pump": 40,
+    "parawing": 75
+  },
+  "summary": "Compact 800 cm² mid-aspect carver with instant tip-breach ventilation recovery and strong high-speed control for kite, strong-wind wing, and punchy surf.",
+  "strengths": [
+    "Class-leading ventilation recovery on tip breaches and airs",
+    "Fluid rail-to-rail carving through steep pockets",
+    "High top-end speed without getting over-foiled"
+  ],
+  "tradeoffs": [
+    "Needs moderate speed or wave push to lift heavier riders",
+    "Shorter pump distance than HA wings"
+  ],
+  "ideal_for": "Kite foilers, strong-wind wingers, and surf foilers who breach tips and throw aggressive carves",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Armstrong%20MA%20800%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Armstrong%20MA%20800%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/armstrong-ma-800.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.armstrongfoils.com/products/ma-mk-ii-front-foil",
+    "photo_alt": "Armstrong MA 800 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

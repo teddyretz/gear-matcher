@@ -1,0 +1,85 @@
+{
+  "id": "armstrong-uha-1100",
+  "slug": "armstrong-uha-1100",
+  "brand": "Armstrong",
+  "model": "UHA 1100",
+  "series": "UHA",
+  "year": 2026,
+  "active": true,
+  "ecosystem": "Armstrong A+",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 1049,
+  "price_complete": 2495,
+  "area_cm2": 1100,
+  "wingspan_cm": 117.7,
+  "aspect_ratio": 12.6,
+  "chord_cm": 11.6,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 79,
+    "ideal": 85,
+    "max": 90
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 150,
+  "available_sizes_cm2": [
+    850,
+    975,
+    1100,
+    1250
+  ],
+  "stall_speed_kt": 6.2,
+  "top_speed_kt": 26,
+  "pump_glide": 10,
+  "carve_turn": 7,
+  "breach_recovery": 7,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 68,
+    "max": 105
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 45,
+    "wing": 88,
+    "wake": 45,
+    "prone": 72,
+    "downwind": 99,
+    "pump": 94,
+    "parawing": 96
+  },
+  "summary": "Ultra-high-aspect 12.6 AR glide specialist built for effortless open-ocean downwind runs, parawing cruising, and flat-water pump endurance.",
+  "strengths": [
+    "Extreme glide ratio across tiny rolling ocean bumps",
+    "Low stall speed simplifies SUP paddle-ups",
+    "Effortless light-wind wing and parawing efficiency"
+  ],
+  "tradeoffs": [
+    "Requires a high-modulus carbon mast for its 117.7 cm span",
+    "Not suited to tight beachbreak pocket turns or jumping"
+  ],
+  "ideal_for": "Dedicated downwind SUP, parawing, light-wind wingers, and endurance pump foilers",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Armstrong%20UHA%201100%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Armstrong%20UHA%201100%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/armstrong-uha-1100.webp",
+    "photo_aspect": "transparent",
+    "photo_source_url": "https://www.armstrongfoils.com/products/uha-front-foil",
+    "photo_alt": "Armstrong UHA 1100 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

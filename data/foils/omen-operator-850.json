@@ -1,0 +1,77 @@
+{
+  "id": "omen-operator-850",
+  "slug": "omen-operator-850",
+  "brand": "Omen",
+  "model": "Operator 850",
+  "series": "Operator",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Omen",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 990,
+  "price_complete": 2590,
+  "area_cm2": 850,
+  "wingspan_cm": 88,
+  "aspect_ratio": 9.1,
+  "chord_cm": 12.4,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 75,
+    "ideal": 82,
+    "max": 90
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 150,
+  "available_sizes_cm2": [
+    700,
+    850,
+    1050
+  ],
+  "stall_speed_kt": 7.2,
+  "top_speed_kt": 28,
+  "pump_glide": 9,
+  "carve_turn": 10,
+  "breach_recovery": 9,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 58,
+    "max": 92
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 84,
+    "wing": 95,
+    "wake": 82,
+    "prone": 96,
+    "downwind": 84,
+    "pump": 65,
+    "parawing": 92
+  },
+  "summary": "Gorge-engineered 850 cm² (AR 9.1) high-modulus carbon surf and swell wing praised for locked-in rail carving and zero-drama tip breaches.",
+  "strengths": [
+    "Crisp, predictable roll-in that holds a hard carve through steep swell faces",
+    "Minimal drag with impressive high-speed control in Hood River wind swell",
+    "Precision monobloc-style stiffness on the Omen fuselage"
+  ],
+  "tradeoffs": [
+    "Needs moderate wind or wave energy for riders above 85 kg",
+    "Boutique ecosystem with smaller used market"
+  ],
+  "ideal_for": "Wing swell, prone surf, parawing, and fast kite-foil carving",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Omen%20Operator%20850%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Omen%20Operator%20850%20foil",
+      "region": "US"
+    }
+  ]
+}

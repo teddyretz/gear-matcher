@@ -1,0 +1,79 @@
+{
+  "id": "duotone-neo-2026",
+  "slug": "duotone-neo-2026",
+  "brand": "Duotone",
+  "model": "Neo",
+  "year": 2026,
+  "image": "/kites/duotone-neo-2026.jpg",
+  "discipline_scores": {
+    "freeride": 64,
+    "big_air": 30,
+    "wave": 92,
+    "foil": 50,
+    "freestyle": 76
+  },
+  "canopy_shape": "delta",
+  "bar_pressure": "medium",
+  "flying_style": "sheet-and-go",
+  "style_tags": [
+    "wave",
+    "strapless",
+    "drift"
+  ],
+  "skill_level": [
+    "intermediate",
+    "advanced"
+  ],
+  "teds_pick": false,
+  "aspect_ratio": "low",
+  "strut_count": 3,
+  "bar_type": "high-y",
+  "aluula": false,
+  "brainchild": false,
+  "turning_speed": "fast",
+  "low_end_power": 6,
+  "depower_range": 9,
+  "relaunch": "easy",
+  "wind_range_low": 12,
+  "wind_range_high": 30,
+  "sizes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "price_new": 1649,
+  "summary": "Duotone's dedicated wave kite designed for excellent drift, quick turning, and intuitive handling on the wave face. Perfect for strapless surfboard riding in onshore and side-shore conditions.",
+  "best_for": "Wave riding and strapless freestyle",
+  "reviews": [],
+  "buy_links": {
+    "new": [
+      {
+        "retailer": "Real Watersports",
+        "url": "https://www.realwatersports.com/search?q=Duotone+Neo+2026",
+        "price": 1649
+      },
+      {
+        "retailer": "MACkite",
+        "url": "https://www.mackiteboarding.com/search?q=Duotone+Neo+2026",
+        "price": 1649
+      },
+      {
+        "retailer": "Kite Paddle Surf",
+        "url": "https://www.kitepaddlesurf.com/search?q=Duotone+Neo+2026",
+        "price": 1649
+      }
+    ],
+    "used": [
+      {
+        "source": "Kiteboarder Classifieds",
+        "url": "https://www.kiteboarder.com/classifieds/?search=Duotone+Neo+2026"
+      }
+    ]
+  }
+}

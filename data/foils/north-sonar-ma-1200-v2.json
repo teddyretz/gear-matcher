@@ -1,0 +1,87 @@
+{
+  "id": "north-sonar-ma-1200-v2",
+  "slug": "north-sonar-ma-1200-v2",
+  "brand": "North",
+  "model": "Sonar MA 1200 V2",
+  "series": "Sonar MA V2",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "North Sonar",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 649,
+  "price_complete": 1749,
+  "area_cm2": 1200,
+  "wingspan_cm": 86,
+  "aspect_ratio": 6.2,
+  "chord_cm": 17.5,
+  "profile_thickness": "medium",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 72,
+    "ideal": 85,
+    "max": 90
+  },
+  "mast_stiffness_requirement": "standard-alloy-ok",
+  "stabilizer_area_cm2": 210,
+  "available_sizes_cm2": [
+    700,
+    850,
+    1050,
+    1200,
+    1500,
+    1850
+  ],
+  "stall_speed_kt": 6.8,
+  "top_speed_kt": 22,
+  "pump_glide": 7,
+  "carve_turn": 9,
+  "breach_recovery": 10,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 65,
+    "max": 102
+  },
+  "skill_levels": [
+    "beginner",
+    "intermediate"
+  ],
+  "discipline_scores": {
+    "kite": 82,
+    "wing": 94,
+    "wake": 92,
+    "prone": 80,
+    "downwind": 55,
+    "pump": 62,
+    "parawing": 68
+  },
+  "summary": "Versatile 1200 cm² mid-aspect all-rounder combining low-end control, forgiving tip breaches, and clean freestyle pop for everyday wing and wake.",
+  "strengths": [
+    "Very predictable takeoff and smooth gybe stability",
+    "Forgiving tip breaches for learning wave riding and jumps",
+    "Strong value inside the North Sonar lineup"
+  ],
+  "tradeoffs": [
+    "Less glide between waves than SF or HA wings",
+    "Modest flat-water pumping endurance"
+  ],
+  "ideal_for": "Beginner to intermediate wing, wake, and freeride kite foilers wanting one dependable wing",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=North%20Sonar%20MA%201200%20V2%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=North%20Sonar%20MA%201200%20V2%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/north-sonar-ma-1200-v2.webp",
+    "photo_aspect": "transparent",
+    "photo_source_url": "https://northkb.com/products/sonar-ma1200v2-front-wing",
+    "photo_alt": "North Sonar MA 1200 V2 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

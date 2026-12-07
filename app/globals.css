@@ -1,0 +1,255 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+@layer base {
+  /* Default palette: FindMyKite (Ocean Blue + Sand) */
+  :root,
+  .light,
+  [data-theme="light"] {
+    --accent: oklch(0.50 0.13 232);
+    --accent-foreground: oklch(0.99 0 0);
+    --radius: 0.75rem;
+    --fmk-ocean: oklch(0.50 0.13 232);
+    --fmk-ocean-light: color-mix(in oklab, var(--fmk-ocean) 12%, transparent);
+    --fmk-ocean-dark: oklch(0.40 0.12 232);
+    --fmk-sand: oklch(0.60 0.14 48);
+    --fmk-sand-light: color-mix(in oklab, var(--fmk-sand) 14%, transparent);
+    --fmk-sand-dark: oklch(0.48 0.13 48);
+    --fm-teal: oklch(0.49 0.12 204);
+    --fm-teal-light: color-mix(in oklab, var(--fm-teal) 12%, transparent);
+    --fm-teal-dark: oklch(0.39 0.11 204);
+    --fm-coral: oklch(0.60 0.15 40);
+    --fm-coral-light: color-mix(in oklab, var(--fm-coral) 14%, transparent);
+    --fm-coral-dark: oklch(0.48 0.14 40);
+  }
+
+  .dark,
+  [data-theme="dark"] {
+    --accent: oklch(0.68 0.13 226);
+    --accent-foreground: oklch(0.14 0.01 240);
+    --radius: 0.75rem;
+    --fmk-ocean: oklch(0.68 0.13 226);
+    --fmk-ocean-light: color-mix(in oklab, var(--fmk-ocean) 16%, transparent);
+    --fmk-ocean-dark: oklch(0.58 0.13 226);
+    --fmk-sand: oklch(0.70 0.14 48);
+    --fmk-sand-light: color-mix(in oklab, var(--fmk-sand) 16%, transparent);
+    --fmk-sand-dark: oklch(0.60 0.14 48);
+    --fm-teal: oklch(0.72 0.13 196);
+    --fm-teal-light: color-mix(in oklab, var(--fm-teal) 16%, transparent);
+    --fm-teal-dark: oklch(0.60 0.13 196);
+    --fm-coral: oklch(0.72 0.14 42);
+    --fm-coral-light: color-mix(in oklab, var(--fm-coral) 16%, transparent);
+    --fm-coral-dark: oklch(0.60 0.14 42);
+  }
+
+  /* FoilMatcher site scope (Teal + Coral) */
+  [data-site="foil"] {
+    --accent: var(--fm-teal);
+    --fmk-ocean: var(--fm-teal);
+    --fmk-ocean-light: var(--fm-teal-light);
+    --fmk-ocean-dark: var(--fm-teal-dark);
+    --fmk-sand: var(--fm-coral);
+    --fmk-sand-light: var(--fm-coral-light);
+    --fmk-sand-dark: var(--fm-coral-dark);
+  }
+}
+
+@theme inline {
+  --color-ocean: var(--fmk-ocean);
+  --color-ocean-light: var(--fmk-ocean-light);
+  --color-ocean-dark: var(--fmk-ocean-dark);
+  --color-sand: var(--fmk-sand);
+  --color-sand-light: var(--fmk-sand-light);
+  --color-sand-dark: var(--fmk-sand-dark);
+  --color-slate: var(--foreground);
+  --color-card: var(--surface);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-inter), system-ui, sans-serif;
+  --animate-badge-pop: badgePop 180ms ease-out;
+  --animate-slide-up: slideUp 220ms ease-out;
+}
+
+@keyframes badgePop {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  0% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}
+
+[aria-current="page"] {
+  color: var(--foreground);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Native select styling harmonized with HeroUI fields */
+select {
+  background-color: var(--surface-secondary);
+  color: var(--foreground);
+  border-color: var(--border);
+  border-radius: var(--radius);
+}
+
+select option {
+  background-color: var(--surface);
+  color: var(--foreground);
+}
+
+/* Native range fallback styling for any custom sliders */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: var(--surface-tertiary);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: linear-gradient(
+    to right,
+    var(--accent) var(--range-pct, 50%),
+    var(--surface-tertiary) var(--range-pct, 50%)
+  );
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: var(--accent);
+  cursor: pointer;
+  border: 2px solid var(--surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  margin-top: -6px;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: var(--accent);
+  cursor: pointer;
+  border: 2px solid var(--surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+input[type="range"]::-moz-range-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: var(--surface-tertiary);
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-foreground);
+}
+
+/* Liquid Glass surfaces for hero video overlays */
+.liquid-glass {
+  position: relative;
+  background: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.56) 0%,
+    rgba(240, 248, 255, 0.4) 55%,
+    rgba(255, 255, 255, 0.48) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow:
+    0 24px 64px -12px rgba(4, 18, 32, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.28);
+  -webkit-backdrop-filter: blur(22px) saturate(185%) brightness(1.05);
+  backdrop-filter: blur(22px) saturate(185%) brightness(1.05);
+  --foreground: oklch(0.15 0.02 232);
+  --muted: oklch(0.32 0.03 232);
+  --border: rgba(15, 23, 42, 0.14);
+  --surface-secondary: rgba(255, 255, 255, 0.44);
+}
+
+.dark .liquid-glass,
+[data-theme="dark"] .liquid-glass {
+  background: linear-gradient(
+    155deg,
+    rgba(12, 24, 38, 0.52) 0%,
+    rgba(8, 17, 29, 0.4) 55%,
+    rgba(14, 28, 44, 0.48) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow:
+    0 28px 72px -12px rgba(0, 0, 0, 0.54),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.08);
+  -webkit-backdrop-filter: blur(24px) saturate(180%) brightness(1.04);
+  backdrop-filter: blur(24px) saturate(180%) brightness(1.04);
+  --foreground: oklch(0.97 0.005 220);
+  --muted: oklch(0.8 0.02 220);
+  --border: rgba(255, 255, 255, 0.16);
+  --surface-secondary: rgba(255, 255, 255, 0.08);
+}
+
+.liquid-glass-tile {
+  background: rgba(255, 255, 255, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.56);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  backdrop-filter: blur(12px) saturate(140%);
+}
+
+.dark .liquid-glass-tile,
+[data-theme="dark"] .liquid-glass-tile {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.liquid-glass-pill {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.24) 0%,
+    rgba(255, 255, 255, 0.12) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  box-shadow:
+    0 10px 30px -8px rgba(4, 18, 32, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.48);
+  -webkit-backdrop-filter: blur(18px) saturate(175%);
+  backdrop-filter: blur(18px) saturate(175%);
+}

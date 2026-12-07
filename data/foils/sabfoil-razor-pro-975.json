@@ -1,0 +1,84 @@
+{
+  "id": "sabfoil-razor-pro-975",
+  "slug": "sabfoil-razor-pro-975",
+  "brand": "Sabfoil",
+  "model": "Razor Pro 975",
+  "series": "Razor Pro",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Sabfoil Kraken",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 829,
+  "price_complete": 2149,
+  "area_cm2": 815,
+  "wingspan_cm": 97.5,
+  "aspect_ratio": 11.7,
+  "chord_cm": 10.4,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 73,
+    "ideal": 83,
+    "max": 93
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 145,
+  "available_sizes_cm2": [
+    725,
+    815,
+    975,
+    1175
+  ],
+  "stall_speed_kt": 7.5,
+  "top_speed_kt": 27,
+  "pump_glide": 10,
+  "carve_turn": 8,
+  "breach_recovery": 8,
+  "pitch_stability": "loose",
+  "rider_weight_range_kg": {
+    "min": 58,
+    "max": 90
+  },
+  "skill_levels": [
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 82,
+    "wing": 92,
+    "wake": 52,
+    "prone": 90,
+    "downwind": 96,
+    "pump": 84,
+    "parawing": 94
+  },
+  "summary": "High-aspect 11.7 AR wing (975 mm span, 815 cm² area) built for fast open-swell downwinders, wave linking, and high-efficiency winging.",
+  "strengths": [
+    "Razor-sharp glide efficiency with surprising turn fluidity",
+    "Fast speed envelope for linking open-ocean swell trains",
+    "Compact area keeps control high in strong gusts"
+  ],
+  "tradeoffs": [
+    "Requires intermediate-plus takeoff speed and clean mast stiffness",
+    "Sabfoil names by wingspan (975 mm = 815 cm²)"
+  ],
+  "ideal_for": "Advanced downwind, parawing, wing swell, and prone surf riders on Sabfoil Kraken",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Sabfoil%20Razor%20Pro%20975%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Sabfoil%20Razor%20Pro%20975%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/sabfoil-razor-pro-975.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.silentsports.com/products/sabfoil-razor-780-front-wing-ffu242",
+    "photo_alt": "Sabfoil Razor Pro 975 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "gong-fluid-h-v3-l",
+  "slug": "gong-fluid-h-v3-l",
+  "brand": "Gong",
+  "model": "Fluid H V3 L",
+  "series": "Fluid H V3",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Gong V3",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 499,
+  "price_complete": 1399,
+  "area_cm2": 960,
+  "wingspan_cm": 92,
+  "aspect_ratio": 8.8,
+  "chord_cm": 13.6,
+  "profile_thickness": "thin",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 75,
+    "ideal": 85,
+    "max": 92
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 175,
+  "available_sizes_cm2": [
+    650,
+    790,
+    960,
+    1150
+  ],
+  "stall_speed_kt": 7,
+  "top_speed_kt": 26,
+  "pump_glide": 8,
+  "carve_turn": 9,
+  "breach_recovery": 9,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 62,
+    "max": 95
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 82,
+    "wing": 94,
+    "wake": 82,
+    "prone": 90,
+    "downwind": 76,
+    "pump": 68,
+    "parawing": 86
+  },
+  "summary": "Direct-to-consumer 960 cm² (AR 8.8) wave and wing carving specialist offering crisp turn initiation at roughly half the price of boutique carbon wings.",
+  "strengths": [
+    "Playful, skatey rail-to-rail carving across wing, prone, and kite waves",
+    "Unbeatable price-to-performance on the rigid Gong V3 titanium/carbon interface",
+    "Clean tip breach recovery in steep swells"
+  ],
+  "tradeoffs": [
+    "Less raw pump glide than Veloce H V3 or 10+ AR wings",
+    "Gong V3 fuselage is not backward-compatible with V2 without adapter"
+  ],
+  "ideal_for": "Value-minded wing wave, prone surf, kite foil, and freestyle riders",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Gong%20Fluid%20H%20V3%20L%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Gong%20Fluid%20H%20V3%20L%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/gong-fluid-h-v3-l.webp",
+    "photo_aspect": "transparent",
+    "photo_source_url": "https://www.gong-galaxy.com/products/gong-foil-front-wing-fluid-h",
+    "photo_alt": "Gong Fluid H V3 L hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

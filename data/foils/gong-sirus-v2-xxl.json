@@ -1,0 +1,86 @@
+{
+  "id": "gong-sirus-v2-xxl",
+  "slug": "gong-sirus-v2-xxl",
+  "brand": "Gong",
+  "model": "Sirus V2 XXL (156)",
+  "series": "Sirus V2",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Gong V3",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 749,
+  "price_complete": 1799,
+  "area_cm2": 1920,
+  "wingspan_cm": 156,
+  "aspect_ratio": 12.7,
+  "chord_cm": 16,
+  "profile_thickness": "medium",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 70,
+    "ideal": 75,
+    "max": 82
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 220,
+  "available_sizes_cm2": [
+    1480,
+    1680,
+    1920,
+    2350
+  ],
+  "stall_speed_kt": 4.6,
+  "top_speed_kt": 17,
+  "pump_glide": 10,
+  "carve_turn": 4,
+  "breach_recovery": 6,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 65,
+    "max": 115
+  },
+  "skill_levels": [
+    "beginner",
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 20,
+    "wing": 74,
+    "wake": 45,
+    "prone": 38,
+    "downwind": 84,
+    "pump": 100,
+    "parawing": 66
+  },
+  "summary": "Ultra-span 156 cm (1920 cm², AR 12.7) flat-water dock-start and ultra-lightwind pump machine built for multi-minute effortless endurance runs.",
+  "strengths": [
+    "Lowest stall speed (~4.6 kt) makes flat-water dock starts remarkably forgiving",
+    "156 cm span delivers near-effortless cadence pumping",
+    "Fraction of the price of comparable giant pump wings"
+  ],
+  "tradeoffs": [
+    "Huge span turns slowly and needs careful dock clearance",
+    "Demands a thick high-modulus carbon mast"
+  ],
+  "ideal_for": "Dedicated dock-start pump foilers and 7-10 kt ultra-lightwind wing sessions",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Gong%20Sirus%20V2%20XXL%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Gong%20Sirus%20V2%20XXL%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/gong-sirus-v2-xxl.webp",
+    "photo_aspect": "transparent",
+    "photo_source_url": "https://www.gong-galaxy.com/products/gong-foil-front-wing-sirus-atmo-carbon",
+    "photo_alt": "Gong Sirus V2 XXL (156) hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

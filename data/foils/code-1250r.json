@@ -1,0 +1,87 @@
+{
+  "id": "code-1250r",
+  "slug": "code-1250r",
+  "brand": "Code Foils",
+  "model": "1250R",
+  "series": "R-Series",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Code Foils",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 1145,
+  "price_complete": 2675,
+  "area_cm2": 1250,
+  "wingspan_cm": 125,
+  "aspect_ratio": 12.5,
+  "chord_cm": 12.4,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 75,
+    "ideal": 80,
+    "max": 85
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 150,
+  "available_sizes_cm2": [
+    680,
+    770,
+    860,
+    960,
+    1075,
+    1250
+  ],
+  "stall_speed_kt": 5.8,
+  "top_speed_kt": 24,
+  "pump_glide": 10,
+  "carve_turn": 7,
+  "breach_recovery": 7,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 72,
+    "max": 115
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 35,
+    "wing": 85,
+    "wake": 40,
+    "prone": 58,
+    "downwind": 99,
+    "pump": 97,
+    "parawing": 94
+  },
+  "summary": "125 cm span ultra-efficient light-wind downwind and flat-water pump engine built for small-bump paddle-ups and long endurance glides.",
+  "strengths": [
+    "Effortless flat-water paddle-ups and dock starts",
+    "Glides indefinitely across minimal wind-chop swells",
+    "Fast cruising speed for a 1250 cm² pump wing"
+  ],
+  "tradeoffs": [
+    "125 cm wingspan demands high-modulus carbon mast stiffness",
+    "Too wide for steep surf pocket turns"
+  ],
+  "ideal_for": "Small-bump downwind SUP, flat-water pump endurance, and ultra-lightwind parawing",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Code%20Foils%201250R%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Code%20Foils%201250R%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/code-1250r.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.greenhatkiteboarding.com/products/code-r-series-front-wings",
+    "photo_alt": "Code Foils 1250R hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

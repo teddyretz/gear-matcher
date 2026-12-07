@@ -1,0 +1,86 @@
+{
+  "id": "kt-nomad-980",
+  "slug": "kt-nomad-980",
+  "brand": "KT Foiling",
+  "model": "Nomad 980",
+  "series": "Nomad",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "KT Foiling",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 849,
+  "price_complete": 2249,
+  "area_cm2": 980,
+  "wingspan_cm": 93.5,
+  "aspect_ratio": 8.9,
+  "chord_cm": 13.4,
+  "profile_thickness": "medium",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 77,
+    "ideal": 82,
+    "max": 88
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 170,
+  "available_sizes_cm2": [
+    700,
+    830,
+    980,
+    1140,
+    1320
+  ],
+  "stall_speed_kt": 7.2,
+  "top_speed_kt": 24,
+  "pump_glide": 9,
+  "carve_turn": 10,
+  "breach_recovery": 9,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 65,
+    "max": 98
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 84,
+    "wing": 96,
+    "wake": 88,
+    "prone": 96,
+    "downwind": 86,
+    "pump": 78,
+    "parawing": 88
+  },
+  "summary": "Swept mid-high aspect 980 cm² all-rounder engineered for skatey surf carving without giving up meaningful wave-to-wave glide.",
+  "strengths": [
+    "Playful swept outline delivers intuitive surf-style carves",
+    "Bridges mid-aspect turning with near-9.0 AR pump glide",
+    "Very forgiving in turbulent whitewater and ocean chop"
+  ],
+  "tradeoffs": [
+    "Slightly less top-end downwind glide than Atlas 960",
+    "Smaller used market than legacy brands"
+  ],
+  "ideal_for": "All-around wing wave, prone surf, and wake foilers wanting surfy flow plus glide",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=KT%20Foiling%20Nomad%20980%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=KT%20Foiling%20Nomad%20980%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/kt-nomad-980.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.greenhatkiteboarding.com/products/kt-nomad-front-wing",
+    "photo_alt": "KT Foiling Nomad 980 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

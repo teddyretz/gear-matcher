@@ -1,0 +1,85 @@
+{
+  "id": "slingshot-one-lock-glide-1125",
+  "slug": "slingshot-one-lock-glide-1125",
+  "brand": "Slingshot",
+  "model": "One-Lock Glide 1125",
+  "series": "One-Lock Glide",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Slingshot One-Lock",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 649,
+  "price_complete": 1699,
+  "area_cm2": 1125,
+  "wingspan_cm": 98,
+  "aspect_ratio": 8.5,
+  "chord_cm": 14.2,
+  "profile_thickness": "thin",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 72,
+    "ideal": 82,
+    "max": 92
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 180,
+  "available_sizes_cm2": [
+    725,
+    925,
+    1125,
+    1325
+  ],
+  "stall_speed_kt": 6.9,
+  "top_speed_kt": 24,
+  "pump_glide": 9,
+  "carve_turn": 9,
+  "breach_recovery": 9,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 65,
+    "max": 100
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 78,
+    "wing": 95,
+    "wake": 85,
+    "prone": 88,
+    "downwind": 88,
+    "pump": 84,
+    "parawing": 88
+  },
+  "summary": "Mid-high aspect 1125 cm² One-Lock wing adding serious glide, speed, and wave pumping to Slingshot's tool-free quick-rig platform.",
+  "strengths": [
+    "Instant tool-free wing swaps when conditions shift",
+    "Strong 8.5 AR glide for wing freeride, wake pumping, and downwind",
+    "Accessible price compared to European carbon competitors"
+  ],
+  "tradeoffs": [
+    "98 cm span rewards the One-Lock Carbon mast over alloy",
+    "Less extreme glide than 11+ AR downwind wings"
+  ],
+  "ideal_for": "Progressing wing, wake-pump, and multi-sport foilers who value fast zero-tool rigging",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Slingshot%20One-Lock%20Glide%201125%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Slingshot%20One-Lock%20Glide%201125%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/slingshot-one-lock-glide-1125.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.slingshotsports.com/products/one-lock-glide-front-wing",
+    "photo_alt": "Slingshot One-Lock Glide 1125 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

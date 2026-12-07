@@ -1,0 +1,80 @@
+{
+  "id": "duotone-evo-2025",
+  "slug": "duotone-evo-2025",
+  "brand": "Duotone",
+  "model": "Evo",
+  "year": 2025,
+  "image": "/kites/duotone-evo-2025.jpg",
+  "discipline_scores": {
+    "freeride": 94,
+    "big_air": 50,
+    "wave": 82,
+    "foil": 82,
+    "freestyle": 48
+  },
+  "canopy_shape": "delta",
+  "bar_pressure": "medium",
+  "flying_style": "sheet-and-go",
+  "style_tags": [
+    "freeride",
+    "all-around",
+    "wave"
+  ],
+  "skill_level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+  ],
+  "teds_pick": false,
+  "aspect_ratio": "medium",
+  "strut_count": 3,
+  "bar_type": "high-y",
+  "aluula": false,
+  "brainchild": false,
+  "turning_speed": "medium",
+  "low_end_power": 7,
+  "depower_range": 8,
+  "relaunch": "easy",
+  "wind_range_low": 10,
+  "wind_range_high": 30,
+  "sizes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14
+  ],
+  "price_new": 1599,
+  "summary": "The benchmark all-around kite that excels in every condition. Known for its incredible wind range, easy handling, and versatility across twin-tip, surfboard, and foil riding.",
+  "best_for": "All-around freeriding",
+  "reviews": [],
+  "buy_links": {
+    "new": [
+      {
+        "retailer": "Real Watersports",
+        "url": "https://www.realwatersports.com/search?q=Duotone+Evo+2025",
+        "price": 1599
+      },
+      {
+        "retailer": "MACkite",
+        "url": "https://www.mackiteboarding.com/search?q=Duotone+Evo+2025",
+        "price": 1599
+      },
+      {
+        "retailer": "Kite Paddle Surf",
+        "url": "https://www.kitepaddlesurf.com/search?q=Duotone+Evo+2025",
+        "price": 1599
+      }
+    ],
+    "used": [
+      {
+        "source": "Kiteboarder Classifieds",
+        "url": "https://www.kiteboarder.com/classifieds/?search=Duotone+Evo+2025"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "f-one-sk8-650",
+  "slug": "f-one-sk8-650",
+  "brand": "F-One",
+  "model": "SK8 650",
+  "series": "SK8",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "F-One Titan",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 849,
+  "price_complete": 2249,
+  "area_cm2": 650,
+  "wingspan_cm": 72.5,
+  "aspect_ratio": 8,
+  "chord_cm": 11.4,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 80,
+    "ideal": 85,
+    "max": 95
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 145,
+  "available_sizes_cm2": [
+    550,
+    650,
+    750,
+    850,
+    950,
+    1050,
+    1150
+  ],
+  "stall_speed_kt": 9.2,
+  "top_speed_kt": 29,
+  "pump_glide": 7,
+  "carve_turn": 10,
+  "breach_recovery": 9,
+  "pitch_stability": "loose",
+  "rider_weight_range_kg": {
+    "min": 50,
+    "max": 85
+  },
+  "skill_levels": [
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 98,
+    "wing": 88,
+    "wake": 74,
+    "prone": 92,
+    "downwind": 62,
+    "pump": 45,
+    "parawing": 78
+  },
+  "summary": "Razor-quick 650 cm² kite-foil and nuking-wind wave carver built for high speed, steep ocean faces, and tight pocket snaps.",
+  "strengths": [
+    "Blistering kite-foil speed and effortless swell carving",
+    "Shrugs off 25-35 kt wing wind without feeling over-foiled",
+    "Compact 72.5 cm span rolls instantaneously"
+  ],
+  "tradeoffs": [
+    "High takeoff speed limits light-wind use",
+    "Not suited to beginners or flat-water pumping"
+  ],
+  "ideal_for": "Dedicated kite foilers, tow-in surf, and high-wind wing wave riders",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=F-One%20SK8%20650%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=F-One%20SK8%20650%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/f-one-sk8-650.webp",
+    "photo_aspect": "transparent",
+    "photo_source_url": "https://www.realwatersports.com/products/f-one-sk8-v3-hm-carbon-t2-front-wing",
+    "photo_alt": "F-One SK8 650 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

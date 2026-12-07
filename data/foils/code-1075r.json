@@ -1,0 +1,86 @@
+{
+  "id": "code-1075r",
+  "slug": "code-1075r",
+  "brand": "Code Foils",
+  "model": "1075R",
+  "series": "R-Series",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Code Foils",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 1060,
+  "price_complete": 2810,
+  "area_cm2": 1075,
+  "wingspan_cm": 116.5,
+  "aspect_ratio": 12.6,
+  "chord_cm": 11.7,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 78,
+    "ideal": 82,
+    "max": 85
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 145,
+  "available_sizes_cm2": [
+    770,
+    860,
+    960,
+    1075,
+    1250
+  ],
+  "stall_speed_kt": 5.8,
+  "top_speed_kt": 27,
+  "pump_glide": 10,
+  "carve_turn": 7,
+  "breach_recovery": 8,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 70,
+    "max": 110
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 42,
+    "wing": 92,
+    "wake": 52,
+    "prone": 74,
+    "downwind": 100,
+    "pump": 96,
+    "parawing": 98
+  },
+  "summary": "Flagship 1075 cm² (AR 12.6, 116.5 cm span) downwind SUP, parawing, and endurance pump glider known for effortless paddle-ups and sustained glide speed.",
+  "strengths": [
+    "Arguably the benchmark all-around open-ocean downwind SUP size for 75-95 kg riders",
+    "Connects long, slow swells with minimal pumping effort",
+    "Strong flat-water dock-start endurance once up to speed"
+  ],
+  "tradeoffs": [
+    "116.5 cm span requires Code Plus/HM mast stiffness",
+    "Wider turning arc than S-Series wings"
+  ],
+  "ideal_for": "Open-ocean downwind SUP, parawing downwinders, and flat-water endurance pumping",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Code%20Foils%201075R%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Code%20Foils%201075R%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/code-1075r.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.greenhatkiteboarding.com/products/code-r-series-front-wings",
+    "photo_alt": "Code Foils 1075R hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

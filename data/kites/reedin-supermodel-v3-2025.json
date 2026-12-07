@@ -1,0 +1,79 @@
+{
+  "id": "reedin-supermodel-v3-2025",
+  "slug": "reedin-supermodel-v3-2025",
+  "brand": "Reedin",
+  "model": "Super Model V3",
+  "year": 2025,
+  "image": "/kites/reedin-supermodel-v3-2025.jpg",
+  "discipline_scores": {
+    "freeride": 94,
+    "big_air": 60,
+    "wave": 38,
+    "foil": 50,
+    "freestyle": 48
+  },
+  "canopy_shape": "hybrid",
+  "bar_pressure": "medium",
+  "flying_style": "balanced",
+  "style_tags": [
+    "freeride",
+    "performance",
+    "all-around"
+  ],
+  "skill_level": [
+    "intermediate",
+    "advanced"
+  ],
+  "teds_pick": false,
+  "aspect_ratio": "high",
+  "strut_count": 3,
+  "bar_type": "low-v",
+  "aluula": false,
+  "brainchild": false,
+  "turning_speed": "fast",
+  "low_end_power": 7,
+  "depower_range": 8,
+  "relaunch": "easy",
+  "wind_range_low": 10,
+  "wind_range_high": 32,
+  "sizes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "price_new": 1699,
+  "summary": "The Reedin Super Model V3 is a performance freeride kite with a higher aspect ratio than typical all-around kites. It delivers excellent upwind ability and good boost while remaining user-friendly.",
+  "best_for": "Performance-oriented freeriders wanting upwind ability and versatility",
+  "reviews": [],
+  "buy_links": {
+    "new": [
+      {
+        "retailer": "Real Watersports",
+        "url": "https://www.realwatersports.com/search?q=Reedin+Super+Model+V3+2025",
+        "price": 1699
+      },
+      {
+        "retailer": "MACkite",
+        "url": "https://www.mackiteboarding.com/search?q=Reedin+Super+Model+V3+2025",
+        "price": 1699
+      },
+      {
+        "retailer": "Kite Paddle Surf",
+        "url": "https://www.kitepaddlesurf.com/search?q=Reedin+Super+Model+V3+2025",
+        "price": 1699
+      }
+    ],
+    "used": [
+      {
+        "source": "Kiteboarder Classifieds",
+        "url": "https://www.kiteboarder.com/classifieds/?search=Reedin+Super+Model"
+      }
+    ]
+  }
+}

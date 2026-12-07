@@ -1,0 +1,81 @@
+{
+  "id": "ozone-vortex-ultra-x-v1-2025",
+  "slug": "ozone-vortex-ultra-x-v1-2025",
+  "brand": "Ozone",
+  "model": "Vortex Ultra-X V1",
+  "year": 2025,
+  "image": "/kites/ozone-vortex-ultra-x-v1-2025.jpg",
+  "discipline_scores": {
+    "freeride": 68,
+    "big_air": 97,
+    "wave": 8,
+    "foil": 73,
+    "freestyle": 25
+  },
+  "canopy_shape": "delta",
+  "bar_pressure": "light",
+  "flying_style": "balanced",
+  "style_tags": [
+    "big air",
+    "race",
+    "megaloops",
+    "hangtime",
+    "premium"
+  ],
+  "skill_level": [
+    "advanced"
+  ],
+  "teds_pick": true,
+  "aspect_ratio": "high",
+  "strut_count": 3,
+  "bar_type": "low-v",
+  "aluula": true,
+  "brainchild": false,
+  "turning_speed": "medium",
+  "low_end_power": 8,
+  "depower_range": 8,
+  "relaunch": "medium",
+  "wind_range_low": 10,
+  "wind_range_high": 40,
+  "sizes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15
+  ],
+  "price_new": 3299,
+  "summary": "The Ozone Edge Aluula is the premium version of their flagship big air kite, using Aluula composite material for dramatically reduced weight and increased rigidity. The result is extended hangtime and broader wind range.",
+  "best_for": "Elite big air riders wanting the absolute best performance with no budget constraints",
+  "reviews": [],
+  "buy_links": {
+    "new": [
+      {
+        "retailer": "Real Watersports",
+        "url": "https://www.realwatersports.com/search?q=Ozone+Edge+Aluula+2025",
+        "price": 3299
+      },
+      {
+        "retailer": "MACkite",
+        "url": "https://www.mackiteboarding.com/search?q=Ozone+Edge+Aluula+2025",
+        "price": 3299
+      },
+      {
+        "retailer": "Kite Paddle Surf",
+        "url": "https://www.kitepaddlesurf.com/search?q=Ozone+Edge+Aluula+2025",
+        "price": 3299
+      }
+    ],
+    "used": [
+      {
+        "source": "Kiteboarder Classifieds",
+        "url": "https://www.kiteboarder.com/classifieds/?search=Ozone+Edge+Aluula"
+      }
+    ]
+  }
+}

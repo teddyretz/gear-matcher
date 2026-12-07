@@ -1,0 +1,85 @@
+{
+  "id": "duotone-aero-carve-2-0-dlab-850",
+  "slug": "duotone-aero-carve-2-0-dlab-850",
+  "brand": "Duotone",
+  "model": "Aero Carve 2.0 D/LAB 850",
+  "series": "Aero Carve 2.0 D/LAB",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Duotone 3BS / D/LAB",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 999,
+  "price_complete": 2499,
+  "area_cm2": 850,
+  "wingspan_cm": 73.2,
+  "aspect_ratio": 6.3,
+  "chord_cm": 15,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 75,
+    "ideal": 82,
+    "max": 90
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 180,
+  "available_sizes_cm2": [
+    500,
+    650,
+    850,
+    1100
+  ],
+  "stall_speed_kt": 8.5,
+  "top_speed_kt": 27,
+  "pump_glide": 7,
+  "carve_turn": 10,
+  "breach_recovery": 9,
+  "pitch_stability": "loose",
+  "rider_weight_range_kg": {
+    "min": 58,
+    "max": 92
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 97,
+    "wing": 94,
+    "wake": 82,
+    "prone": 86,
+    "downwind": 55,
+    "pump": 45,
+    "parawing": 72
+  },
+  "summary": "Lightweight, fast-turning 850 cm² D/LAB carbon wing built for dual kite-foil and wing freestyle/wave duty with explosive pop.",
+  "strengths": [
+    "Seamless crossover between high-wind winging and kite foiling",
+    "Explosive freestyle pop and ultra-tight surf carves",
+    "Low-drag D/LAB profile holds composure at 25+ kt"
+  ],
+  "tradeoffs": [
+    "Lower aspect ratio limits flat-water pumping distance",
+    "Premium D/LAB carbon pricing"
+  ],
+  "ideal_for": "Kite foilers and wing freestylers/wave riders wanting instant roll and jump pop",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Duotone%20Aero%20Carve%202.0%20D%2FLAB%20850%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Duotone%20Aero%20Carve%202.0%20D%2FLAB%20850%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/duotone-aero-carve-2-0-dlab-850.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.houstonkiteboarding.com/products/duotone-front-wing-carve-3-0-d-lab",
+    "photo_alt": "Duotone Aero Carve 2.0 D/LAB 850 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

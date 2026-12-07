@@ -1,0 +1,84 @@
+{
+  "id": "slingshot-one-lock-kite-855",
+  "slug": "slingshot-one-lock-kite-855",
+  "brand": "Slingshot",
+  "model": "One-Lock Kite 855",
+  "series": "One-Lock Kite",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Slingshot One-Lock",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 599,
+  "price_complete": 1649,
+  "area_cm2": 855,
+  "wingspan_cm": 83,
+  "aspect_ratio": 8.1,
+  "chord_cm": 12.8,
+  "profile_thickness": "thin",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 82,
+    "ideal": 92,
+    "max": 102
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 160,
+  "available_sizes_cm2": [
+    755,
+    855,
+    955
+  ],
+  "stall_speed_kt": 8,
+  "top_speed_kt": 27,
+  "pump_glide": 8,
+  "carve_turn": 9,
+  "breach_recovery": 9,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 58,
+    "max": 95
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 98,
+    "wing": 86,
+    "wake": 78,
+    "prone": 76,
+    "downwind": 62,
+    "pump": 50,
+    "parawing": 75
+  },
+  "summary": "Purpose-built 855 cm² kite-foil carver with zero-bolt One-Lock assembly, strong upwind speed, and smooth swell turning.",
+  "strengths": [
+    "Dedicated kite-foil speed and upwind drive with tool-free rigging",
+    "Great value complete kit for kite foilers",
+    "Easy swap with One-Lock Glide or Ease wings on one mast"
+  ],
+  "tradeoffs": [
+    "Locked into Slingshot One-Lock masts",
+    "Smaller area requires clean wing-foil pumping technique"
+  ],
+  "ideal_for": "Dedicated kite foilers wanting fast beach setup and carving speed",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Slingshot%20One-Lock%20Kite%20855%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Slingshot%20One-Lock%20Kite%20855%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/slingshot-one-lock-kite-855.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.slingshotsports.com/products/one-lock-kite-front-wings",
+    "photo_alt": "Slingshot One-Lock Kite 855 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}
