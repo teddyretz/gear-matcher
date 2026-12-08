@@ -29,6 +29,17 @@ const nextConfig = {
         destination: '/brand/:brand',
         permanent: true,
       },
+      // Singular index aliases observed in analytics and crawler traffic.
+      {
+        source: '/kite',
+        destination: '/kites',
+        permanent: true,
+      },
+      {
+        source: '/foil',
+        destination: '/foils',
+        permanent: true,
+      },
     ];
   },
 };

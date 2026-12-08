@@ -12,6 +12,8 @@ test('resolveSiteFromHost maps production and www domains cleanly', () => {
   assert.equal(resolveSiteFromHost('findmykite.com'), 'kite');
   assert.equal(resolveSiteFromHost('www.findmykite.com'), 'kite');
   assert.equal(resolveSiteFromHost('FINDMYKITE.COM:443'), 'kite');
+  assert.equal(resolveSiteFromHost('kitematch.com'), 'kite');
+  assert.equal(resolveSiteFromHost('www.kitematch.com'), 'kite');
   assert.equal(resolveSiteFromHost('foilmatcher.com'), 'foil');
   assert.equal(resolveSiteFromHost('www.foilmatcher.com'), 'foil');
   assert.equal(resolveSiteFromHost('foil.localhost:3000'), 'foil');

@@ -77,8 +77,12 @@ export function resolveSiteFromHost(rawHost: string | null | undefined): SiteKey
     host === 'findmykite.com' ||
     host === 'www.findmykite.com' ||
     host.endsWith('.findmykite.com') ||
+    host === 'kitematch.com' ||
+    host === 'www.kitematch.com' ||
+    host.endsWith('.kitematch.com') ||
     host === 'kite.localhost' ||
     host.includes('findmykite') ||
+    host.includes('kitematch') ||
     host.includes('kite-matcher')
   ) {
     return 'kite';
