@@ -1,0 +1,87 @@
+{
+  "id": "armstrong-ha-680",
+  "slug": "armstrong-ha-680",
+  "brand": "Armstrong",
+  "model": "HA 680",
+  "series": "HA",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Armstrong A+",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 849,
+  "price_complete": 2499,
+  "area_cm2": 680,
+  "wingspan_cm": 83.2,
+  "aspect_ratio": 10.2,
+  "chord_cm": 10.3,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 79,
+    "ideal": 85,
+    "max": 93
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 135,
+  "available_sizes_cm2": [
+    580,
+    680,
+    780,
+    880,
+    980,
+    1080,
+    1180
+  ],
+  "stall_speed_kt": 8.2,
+  "top_speed_kt": 31,
+  "pump_glide": 8,
+  "carve_turn": 9,
+  "breach_recovery": 9,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 52,
+    "max": 86
+  },
+  "skill_levels": [
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 94,
+    "wing": 92,
+    "wake": 78,
+    "prone": 92,
+    "downwind": 82,
+    "pump": 45,
+    "parawing": 86
+  },
+  "summary": "High-wind 680 cm² (AR 10.2) speed and big-swell weapon built for 25+ kt winging, tow surf, and fast kite-foil carving on the Armstrong A+ system.",
+  "strengths": [
+    "Locked-in high-speed control past 28 kt without pitch bounce",
+    "Razor-sharp carving in overhead surf and fast kite sessions",
+    "Pairs cleanly with HA 880 or HA 1080 on one Armstrong A+ mast"
+  ],
+  "tradeoffs": [
+    "8.2 kt stall speed demands solid wind, tow speed, or steeper waves",
+    "Not suited for beginners or flat-water pumping"
+  ],
+  "ideal_for": "High-wind winging (25+ kt), kite foiling, tow-in surf, and lightweight advanced riders",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Armstrong%20HA%20680%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Armstrong%20HA%20680%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/armstrong-ha-680.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.armstrongfoils.com/products/ha-front-foil",
+    "photo_alt": "Armstrong HA 680 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

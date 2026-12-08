@@ -1,0 +1,85 @@
+{
+  "id": "cabrinha-fusion-h-series-mkii-850",
+  "slug": "cabrinha-fusion-h-series-mkii-850",
+  "brand": "Cabrinha",
+  "model": "Fusion H-Series MkII 850",
+  "series": "Fusion H-Series MkII",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Cabrinha Fusion",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 699,
+  "price_complete": 1799,
+  "area_cm2": 850,
+  "wingspan_cm": 90,
+  "aspect_ratio": 9.53,
+  "chord_cm": 12.1,
+  "profile_thickness": "thin",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 75,
+    "ideal": 85,
+    "max": 95
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 180,
+  "available_sizes_cm2": [
+    650,
+    850,
+    1050,
+    1300
+  ],
+  "stall_speed_kt": 8,
+  "top_speed_kt": 26,
+  "pump_glide": 9,
+  "carve_turn": 9,
+  "breach_recovery": 8,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 58,
+    "max": 92
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 95,
+    "wing": 92,
+    "wake": 70,
+    "prone": 88,
+    "downwind": 86,
+    "pump": 70,
+    "parawing": 85
+  },
+  "summary": "Pre-preg carbon 9.53 AR high-aspect wing (90 cm span) delivering crisp kite-foil speed, strong upwind angles, and smooth wing-swell glide.",
+  "strengths": [
+    "Excellent value for a full pre-preg carbon 9.5 AR front wing",
+    "Fast, clean tracking for kite foiling and medium-to-strong winging",
+    "Tapered wingtips soften roll initiation"
+  ],
+  "tradeoffs": [
+    "Less plush tip-breach recovery than thicker mid-aspect wings",
+    "Prefers clean speed on takeoff"
+  ],
+  "ideal_for": "Kite foilers and intermediate-to-advanced wingers wanting high-aspect speed at a fair price",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Cabrinha%20Fusion%20H-Series%20MkII%20850%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Cabrinha%20Fusion%20H-Series%20MkII%20850%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/cabrinha-fusion-h-series-mkii-850.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.cabrinha.com/products/fusion-h-series-wingsmkii",
+    "photo_alt": "Cabrinha Fusion H-Series MkII 850 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

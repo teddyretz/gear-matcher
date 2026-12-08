@@ -1,0 +1,86 @@
+{
+  "id": "lift-150-surf-v2",
+  "slug": "lift-150-surf-v2",
+  "brand": "Lift",
+  "model": "150 Surf V2",
+  "series": "Surf V2",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Lift M2",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 725,
+  "price_complete": 2095,
+  "area_cm2": 965,
+  "wingspan_cm": 76.2,
+  "aspect_ratio": 6.5,
+  "chord_cm": 16.5,
+  "profile_thickness": "medium",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 71,
+    "ideal": 76,
+    "max": 84
+  },
+  "mast_stiffness_requirement": "standard-alloy-ok",
+  "stabilizer_area_cm2": 206,
+  "available_sizes_cm2": [
+    774,
+    965,
+    1290,
+    1613
+  ],
+  "stall_speed_kt": 7.8,
+  "top_speed_kt": 23,
+  "pump_glide": 7,
+  "carve_turn": 9,
+  "breach_recovery": 10,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 58,
+    "max": 95
+  },
+  "skill_levels": [
+    "beginner",
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 85,
+    "wing": 86,
+    "wake": 98,
+    "prone": 92,
+    "downwind": 52,
+    "pump": 58,
+    "parawing": 68
+  },
+  "summary": "Compact 965 cm² (150 in²) surf and wake classic delivering instant rail-to-rail carving, forgiving stall, and bulletproof breach recovery.",
+  "strengths": [
+    "Benchmark boat-wake and small-surf carving agility",
+    "Ultra-compact 76 cm span handles tight boat pockets effortlessly",
+    "Bolt-on Lift fuselage integration minimizes drag and wiggle"
+  ],
+  "tradeoffs": [
+    "Shorter pump glide than Lift High Aspect or Vario wings",
+    "Sizes listed in square inches by Lift (150 in² = 965 cm²)"
+  ],
+  "ideal_for": "Wake foilers, prone surf carvers, and eFoil/wing riders who want loose, forgiving turns",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Lift%20150%20Surf%20V2%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Lift%20150%20Surf%20V2%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/lift-150-surf-v2.webp",
+    "photo_aspect": "transparent",
+    "photo_source_url": "https://liftfoils.com/products/200-surf-v2",
+    "photo_alt": "Lift 150 Surf V2 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

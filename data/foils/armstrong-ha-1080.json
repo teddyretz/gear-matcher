@@ -1,0 +1,88 @@
+{
+  "id": "armstrong-ha-1080",
+  "slug": "armstrong-ha-1080",
+  "brand": "Armstrong",
+  "model": "HA 1080",
+  "series": "HA",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Armstrong A+",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 949,
+  "price_complete": 2365,
+  "area_cm2": 1080,
+  "wingspan_cm": 102,
+  "aspect_ratio": 9.63,
+  "chord_cm": 13.4,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 79,
+    "ideal": 85,
+    "max": 90
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 175,
+  "available_sizes_cm2": [
+    580,
+    680,
+    780,
+    880,
+    980,
+    1080,
+    1180
+  ],
+  "stall_speed_kt": 6.6,
+  "top_speed_kt": 24,
+  "pump_glide": 10,
+  "carve_turn": 8,
+  "breach_recovery": 8,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 70,
+    "max": 108
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 65,
+    "wing": 94,
+    "wake": 68,
+    "prone": 86,
+    "downwind": 96,
+    "pump": 88,
+    "parawing": 95
+  },
+  "summary": "High-efficiency 1080 cm² front wing tuned for light-wind winging, open-ocean downwinders, parawing runs, and heavier prone foilers.",
+  "strengths": [
+    "Super low stall speed for paddle-ups and marginal wind",
+    "Long glide between ocean bumps with minimal leg burn",
+    "Stable trailing-edge reflex keeps pitch composed"
+  ],
+  "tradeoffs": [
+    "102 cm span demands a stiff carbon mast",
+    "Wider turning radius than 85 cm surf carvers"
+  ],
+  "ideal_for": "Downwind SUP, parawing, light-wind winging, and 80+ kg prone wave linking",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Armstrong%20HA%201080%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Armstrong%20HA%201080%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/armstrong-ha-1080.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.armstrongfoils.com/products/ha-front-foil",
+    "photo_alt": "Armstrong HA 1080 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "slingshot-one-lock-ease-1550",
+  "slug": "slingshot-one-lock-ease-1550",
+  "brand": "Slingshot",
+  "model": "One-Lock Ease 1550",
+  "series": "One-Lock Ease",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Slingshot One-Lock",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 549,
+  "price_complete": 1449,
+  "area_cm2": 1550,
+  "wingspan_cm": 86.6,
+  "aspect_ratio": 4.8,
+  "chord_cm": 22,
+  "profile_thickness": "thick",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 72,
+    "ideal": 75,
+    "max": 82
+  },
+  "mast_stiffness_requirement": "standard-alloy-ok",
+  "stabilizer_area_cm2": 205,
+  "available_sizes_cm2": [
+    1250,
+    1550,
+    1850
+  ],
+  "stall_speed_kt": 5.7,
+  "top_speed_kt": 17,
+  "pump_glide": 7,
+  "carve_turn": 8,
+  "breach_recovery": 10,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 72,
+    "max": 120
+  },
+  "skill_levels": [
+    "beginner",
+    "intermediate"
+  ],
+  "discipline_scores": {
+    "kite": 50,
+    "wing": 92,
+    "wake": 97,
+    "prone": 68,
+    "downwind": 40,
+    "pump": 70,
+    "parawing": 50
+  },
+  "summary": "High-lift 1550 cm² tool-free foil engineered for effortless first flights behind smaller wakes and light-wind wing progression.",
+  "strengths": [
+    "Immediate low-speed lift behind small wakes or in 11-15 kt wind",
+    "No loose bolts to drop in the lake or boat bilge",
+    "Very stable pitch makes learning turns stress-free"
+  ],
+  "tradeoffs": [
+    "Top speed caps early once powered up",
+    "Not built for high-aspect downwind runs"
+  ],
+  "ideal_for": "Beginner wing foilers, heavier wake foilers, and shared boat setups",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Slingshot%20One-Lock%20Ease%201550%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Slingshot%20One-Lock%20Ease%201550%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/slingshot-one-lock-ease-1550.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.slingshotsports.com/products/one-lock-ease-front-wing",
+    "photo_alt": "Slingshot One-Lock Ease 1550 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

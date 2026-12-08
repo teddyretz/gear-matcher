@@ -1,0 +1,85 @@
+{
+  "id": "unifoil-progression-140",
+  "slug": "unifoil-progression-140",
+  "brand": "Unifoil",
+  "model": "Progression 140",
+  "series": "Progression",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Unifoil Katana",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 849,
+  "price_complete": 2299,
+  "area_cm2": 903,
+  "wingspan_cm": 94,
+  "aspect_ratio": 9.8,
+  "chord_cm": 12.1,
+  "profile_thickness": "thin",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 75,
+    "ideal": 80,
+    "max": 85
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 160,
+  "available_sizes_cm2": [
+    806,
+    903,
+    1097,
+    1290
+  ],
+  "stall_speed_kt": 6.8,
+  "top_speed_kt": 26,
+  "pump_glide": 9,
+  "carve_turn": 9,
+  "breach_recovery": 9,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 60,
+    "max": 95
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 68,
+    "wing": 92,
+    "wake": 78,
+    "prone": 97,
+    "downwind": 88,
+    "pump": 76,
+    "parawing": 92
+  },
+  "summary": "Benchmark 903 cm² (140 in², AR 9.8) prone surf, wing wave, and parawing all-rounder designed by Erik Antonson for intuitive rail-to-rail carving and wave linking.",
+  "strengths": [
+    "Ultra-intuitive breach recovery and smooth stall behavior",
+    "Links 3-to-5 ocean waves effortlessly while carving hard in the pocket",
+    "Massive community tuning knowledge around Katana masts and G10 shims"
+  ],
+  "tradeoffs": [
+    "Slightly lower absolute flat-water glide than 11+ AR downwind wings",
+    "Katana carbon mast recommended over older alloy masts"
+  ],
+  "ideal_for": "Prone surf foilers, wing wave riders, and parawing swells",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Unifoil%20Progression%20140%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Unifoil%20Progression%20140%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/unifoil-progression-140.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.uni-foil.com/products/progression-front-wing",
+    "photo_alt": "Unifoil Progression 140 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

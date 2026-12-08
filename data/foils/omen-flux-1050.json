@@ -1,0 +1,77 @@
+{
+  "id": "omen-flux-1050",
+  "slug": "omen-flux-1050",
+  "brand": "Omen",
+  "model": "Flux 1050",
+  "series": "Flux",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Omen",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 1050,
+  "price_complete": 2650,
+  "area_cm2": 1050,
+  "wingspan_cm": 105,
+  "aspect_ratio": 10.5,
+  "chord_cm": 12.5,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 78,
+    "ideal": 83,
+    "max": 88
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 155,
+  "available_sizes_cm2": [
+    850,
+    1050,
+    1250
+  ],
+  "stall_speed_kt": 6.3,
+  "top_speed_kt": 27,
+  "pump_glide": 10,
+  "carve_turn": 8,
+  "breach_recovery": 9,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 68,
+    "max": 105
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 55,
+    "wing": 96,
+    "wake": 68,
+    "prone": 88,
+    "downwind": 97,
+    "pump": 88,
+    "parawing": 98
+  },
+  "summary": "High-aspect 1050 cm² (AR 10.5) downwind, parawing, and light-wind swell glider designed for continuous Gorge bump linking.",
+  "strengths": [
+    "Fast, effortless bump-to-bump acceleration on parawing and downwind SUP",
+    "Carves far more fluidly than typical 10.5 AR wings",
+    "High breach recovery in steep river or ocean chop"
+  ],
+  "tradeoffs": [
+    "105 cm span requires stiff HM carbon mast",
+    "Higher upfront complete-kit price"
+  ],
+  "ideal_for": "Parawing, downwind SUP, and light-to-medium wind swell winging",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Omen%20Flux%201050%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Omen%20Flux%201050%20foil",
+      "region": "US"
+    }
+  ]
+}

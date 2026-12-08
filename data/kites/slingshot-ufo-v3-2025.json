@@ -1,0 +1,80 @@
+{
+  "id": "slingshot-ufo-v3-2025",
+  "slug": "slingshot-ufo-v3-2025",
+  "brand": "Slingshot",
+  "model": "UFO V3",
+  "year": 2025,
+  "image": "/kites/slingshot-ufo-v3-2025.jpg",
+  "discipline_scores": {
+    "freeride": 58,
+    "big_air": 25,
+    "wave": 86,
+    "foil": 98,
+    "freestyle": 20
+  },
+  "canopy_shape": "delta",
+  "bar_pressure": "light",
+  "flying_style": "active",
+  "style_tags": [
+    "foil",
+    "ultralight",
+    "light wind",
+    "zero-strut"
+  ],
+  "skill_level": [
+    "intermediate",
+    "advanced"
+  ],
+  "teds_pick": true,
+  "aspect_ratio": "medium",
+  "strut_count": 0,
+  "bar_type": "low-v",
+  "aluula": false,
+  "brainchild": false,
+  "turning_speed": "fast",
+  "low_end_power": 9,
+  "depower_range": 8,
+  "relaunch": "medium",
+  "wind_range_low": 6,
+  "wind_range_high": 22,
+  "sizes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+  ],
+  "price_new": 1225,
+  "summary": "The Slingshot UFO V2 is a zero-strut ultralight LEI kite designed for foilboarding. Its strutless design packs down incredibly small and provides excellent low-end power for light wind foiling.",
+  "best_for": "Foilboarders wanting an ultralight single-skin-like kite in LEI form",
+  "reviews": [],
+  "buy_links": {
+    "new": [
+      {
+        "retailer": "Real Watersports",
+        "url": "https://www.realwatersports.com/products/slingshot-ufo-v3-kite",
+        "price": 1249,
+        "type": "direct_product"
+      },
+      {
+        "retailer": "MACkite",
+        "url": "https://www.mackiteboarding.com/search?q=Slingshot+UFO+V2+2025",
+        "price": 1249
+      },
+      {
+        "retailer": "Kite Paddle Surf",
+        "url": "https://www.kitepaddlesurf.com/search?q=Slingshot+UFO+V2+2025",
+        "price": 1249
+      }
+    ],
+    "used": [
+      {
+        "source": "Kiteboarder Classifieds",
+        "url": "https://www.kiteboarder.com/classifieds/?search=Slingshot+UFO"
+      }
+    ]
+  }
+}

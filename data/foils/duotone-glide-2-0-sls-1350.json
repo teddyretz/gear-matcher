@@ -1,0 +1,86 @@
+{
+  "id": "duotone-glide-2-0-sls-1350",
+  "slug": "duotone-glide-2-0-sls-1350",
+  "brand": "Duotone",
+  "model": "Glide 2.0 SLS 1350",
+  "series": "Glide 2.0 SLS",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Duotone 3BS / D/LAB",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 879,
+  "price_complete": 2045,
+  "area_cm2": 1350,
+  "wingspan_cm": 117,
+  "aspect_ratio": 10.1,
+  "chord_cm": 14.4,
+  "profile_thickness": "thin",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 75,
+    "ideal": 82,
+    "max": 85
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 235,
+  "available_sizes_cm2": [
+    750,
+    900,
+    1100,
+    1350
+  ],
+  "stall_speed_kt": 6,
+  "top_speed_kt": 22,
+  "pump_glide": 10,
+  "carve_turn": 7,
+  "breach_recovery": 8,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 75,
+    "max": 118
+  },
+  "skill_levels": [
+    "beginner",
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 45,
+    "wing": 95,
+    "wake": 68,
+    "prone": 70,
+    "downwind": 94,
+    "pump": 94,
+    "parawing": 92
+  },
+  "summary": "Light-wind 1350 cm² AR 10.1 glider built for effortless 10-14 kt wing takeoffs, dock-start pumping, and gentle downwind runs.",
+  "strengths": [
+    "Huge low-end lift and long flat-water glide for heavier riders",
+    "Friendly pitch behavior makes 10+ AR approachable",
+    "Covers light-wind winging, parawing, and pumping on one wing"
+  ],
+  "tradeoffs": [
+    "117 cm span requires a stiff carbon mast and wide carve arcs",
+    "Not built for jumping or steep beachbreaks"
+  ],
+  "ideal_for": "Heavier light-wind wingers, dock-start pumpers, and small-bump downwinders",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Duotone%20Glide%202.0%20SLS%201350%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Duotone%20Glide%202.0%20SLS%201350%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/duotone-glide-2-0-sls-1350.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.houstonkiteboarding.com/products/duotone-front-wing-glide-3-0-sls",
+    "photo_alt": "Duotone Glide 2.0 SLS 1350 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

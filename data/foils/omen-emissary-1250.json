@@ -1,0 +1,78 @@
+{
+  "id": "omen-emissary-1250",
+  "slug": "omen-emissary-1250",
+  "brand": "Omen",
+  "model": "Emissary 1250",
+  "series": "Emissary",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Omen",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 1090,
+  "price_complete": 2690,
+  "area_cm2": 1250,
+  "wingspan_cm": 112,
+  "aspect_ratio": 10,
+  "chord_cm": 14,
+  "profile_thickness": "medium",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 75,
+    "ideal": 82,
+    "max": 85
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 175,
+  "available_sizes_cm2": [
+    1050,
+    1250,
+    1500
+  ],
+  "stall_speed_kt": 5.7,
+  "top_speed_kt": 23,
+  "pump_glide": 10,
+  "carve_turn": 7,
+  "breach_recovery": 8,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 75,
+    "max": 115
+  },
+  "skill_levels": [
+    "beginner",
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 42,
+    "wing": 94,
+    "wake": 76,
+    "prone": 78,
+    "downwind": 95,
+    "pump": 94,
+    "parawing": 94
+  },
+  "summary": "Early-lifting 1250 cm² (AR 10.0) light-wind wing, flat-water paddle-up, and pump specialist offering forgiving pitch stability.",
+  "strengths": [
+    "Low 5.7 kt stall speed gets heavier riders flying in light wind or small bumps",
+    "Strong flat-water dock-start and paddle-up efficiency",
+    "Shares Omen fuselage with Operator 850 for a clean 2-wing quiver"
+  ],
+  "tradeoffs": [
+    "112 cm span feels wide in tight waves",
+    "Needs HM carbon mast stiffness"
+  ],
+  "ideal_for": "Heavier riders, light-wind winging, downwind paddle-ups, and pump foiling",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Omen%20Emissary%201250%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Omen%20Emissary%201250%20foil",
+      "region": "US"
+    }
+  ]
+}

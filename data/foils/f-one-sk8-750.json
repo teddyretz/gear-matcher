@@ -1,0 +1,87 @@
+{
+  "id": "f-one-sk8-750",
+  "slug": "f-one-sk8-750",
+  "brand": "F-One",
+  "model": "SK8 750",
+  "series": "SK8",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "F-One Titan",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 899,
+  "price_complete": 2299,
+  "area_cm2": 750,
+  "wingspan_cm": 78,
+  "aspect_ratio": 8.1,
+  "chord_cm": 12.1,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 75,
+    "ideal": 85,
+    "max": 95
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 145,
+  "available_sizes_cm2": [
+    550,
+    650,
+    750,
+    850,
+    950,
+    1050
+  ],
+  "stall_speed_kt": 7.8,
+  "top_speed_kt": 29,
+  "pump_glide": 8,
+  "carve_turn": 10,
+  "breach_recovery": 9,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 55,
+    "max": 88
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 95,
+    "wing": 94,
+    "wake": 82,
+    "prone": 95,
+    "downwind": 76,
+    "pump": 52,
+    "parawing": 88
+  },
+  "summary": "High-energy 750 cm² (AR 8.1) surf, strong-wind wing, and kite-foil carver delivering effortless rail-to-rail flow and blazing wave-face speed.",
+  "strengths": [
+    "Iconic surfy carve feel with zero front-foot overload at high speed",
+    "Standout kite-foil wave and high-wind wing weapon",
+    "Clean tip breach recovery during aggressive top turns"
+  ],
+  "tradeoffs": [
+    "Smaller surface area requires solid wave push or 18+ kt wind",
+    "Less flat-water pump glide than Eagle or Seven Seas"
+  ],
+  "ideal_for": "Kite-foil wave carving, strong-wind winging, and chest-to-overhead prone surf",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=F-One%20SK8%20750%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=F-One%20SK8%20750%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/f-one-sk8-750.webp",
+    "photo_aspect": "transparent",
+    "photo_source_url": "https://www.realwatersports.com/products/f-one-sk8-v3-hm-carbon-t2-front-wing",
+    "photo_alt": "F-One SK8 750 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

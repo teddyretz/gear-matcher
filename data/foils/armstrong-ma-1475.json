@@ -1,0 +1,87 @@
+{
+  "id": "armstrong-ma-1475",
+  "slug": "armstrong-ma-1475",
+  "brand": "Armstrong",
+  "model": "MA 1475",
+  "series": "MA",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Armstrong A+",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 899,
+  "price_complete": 2295,
+  "area_cm2": 1475,
+  "wingspan_cm": 105,
+  "aspect_ratio": 7.5,
+  "chord_cm": 17.8,
+  "profile_thickness": "thick",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 72,
+    "ideal": 79,
+    "max": 85
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 232,
+  "available_sizes_cm2": [
+    625,
+    800,
+    1000,
+    1225,
+    1475,
+    1750
+  ],
+  "stall_speed_kt": 6.2,
+  "top_speed_kt": 20,
+  "pump_glide": 8,
+  "carve_turn": 8,
+  "breach_recovery": 9,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 75,
+    "max": 120
+  },
+  "skill_levels": [
+    "beginner",
+    "intermediate"
+  ],
+  "discipline_scores": {
+    "kite": 55,
+    "wing": 94,
+    "wake": 94,
+    "prone": 72,
+    "downwind": 75,
+    "pump": 84,
+    "parawing": 80
+  },
+  "summary": "High-lift 1475 cm² mid-aspect wing that pairs early light-wind and small-wake takeoff with surprisingly lively carving for its span.",
+  "strengths": [
+    "Effortless early lift for heavier riders or 10-14 kt winging",
+    "Great small-boat wake pumping and first dock starts",
+    "Much looser turning than similarly sized high-aspect wings"
+  ],
+  "tradeoffs": [
+    "105 cm span benefits noticeably from a Performance or HM mast",
+    "Caps out faster in strong 22+ kt wind"
+  ],
+  "ideal_for": "Heavier wingers, lightwind cruising, wake foilers, and progressing riders stepping up from beginner wings",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Armstrong%20MA%201475%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Armstrong%20MA%201475%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/armstrong-ma-1475.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.armstrongfoils.com/products/ma-mk-ii-front-foil",
+    "photo_alt": "Armstrong MA 1475 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

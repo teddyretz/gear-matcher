@@ -1,0 +1,67 @@
+{
+  "id": "core-pace-pro-2026",
+  "slug": "core-pace-pro-2026",
+  "brand": "Core",
+  "model": "Pace Pro 2",
+  "year": 2026,
+  "image": "/kites/core-pace-pro-2026.jpg",
+  "discipline_scores": {
+    "freeride": 68,
+    "big_air": 97,
+    "wave": 10,
+    "foil": 22,
+    "freestyle": 76
+  },
+  "canopy_shape": "hybrid",
+  "bar_pressure": "light",
+  "flying_style": "balanced",
+  "style_tags": [
+    "big air",
+    "kiteloop",
+    "freestyle",
+    "premium"
+  ],
+  "skill_level": [
+    "intermediate",
+    "advanced"
+  ],
+  "teds_pick": false,
+  "aspect_ratio": "very-high",
+  "strut_count": 5,
+  "bar_type": "high-y",
+  "aluula": true,
+  "brainchild": false,
+  "turning_speed": "very-fast",
+  "low_end_power": 7,
+  "depower_range": 7,
+  "relaunch": "easy",
+  "wind_range_low": 11,
+  "wind_range_high": 42,
+  "sizes": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+  ],
+  "price_new": 2299,
+  "summary": "Second-generation Pace Pro: Core moved from three to five struts on an ALUULA Gold leading edge with ExoTex Light struts and a fixed bridle. Built for big air and kiteloops with cleaner loop radii and more predictable timing than the v1. Requires the Sensor 4 bar.",
+  "best_for": "Committed big air and kiteloop riders who want an Aluula looping kite",
+  "reviews": [],
+  "buy_links": {
+    "new": [
+      {
+        "retailer": "Real Watersports",
+        "url": "https://www.realwatersports.com/search?q=Core+Pace+Pro+2026",
+        "price": 2299
+      }
+    ],
+    "used": [
+      {
+        "source": "Kiteboarder Classifieds",
+        "url": "https://www.kiteboarder.com/classifieds/?search=Core+Pace+Pro"
+      }
+    ]
+  }
+}

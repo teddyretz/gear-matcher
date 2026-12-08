@@ -1,0 +1,89 @@
+{
+  "id": "code-1130s",
+  "slug": "code-1130s",
+  "brand": "Code Foils",
+  "model": "1130S",
+  "series": "S-Series",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Code Foils",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 1045,
+  "price_complete": 2550,
+  "area_cm2": 1130,
+  "wingspan_cm": 103.5,
+  "aspect_ratio": 9.5,
+  "chord_cm": 13.8,
+  "profile_thickness": "medium",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 75,
+    "ideal": 80,
+    "max": 85
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 158,
+  "available_sizes_cm2": [
+    500,
+    615,
+    720,
+    850,
+    980,
+    1130,
+    1300,
+    1540
+  ],
+  "stall_speed_kt": 6.4,
+  "top_speed_kt": 23,
+  "pump_glide": 10,
+  "carve_turn": 9,
+  "breach_recovery": 9,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 72,
+    "max": 112
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 58,
+    "wing": 95,
+    "wake": 78,
+    "prone": 92,
+    "downwind": 97,
+    "pump": 90,
+    "parawing": 95
+  },
+  "summary": "High-modulus 1130 cm² surf-and-downwind favorite offering super early paddle-ups, effortless wave linking, and agile turns for its 103.5 cm span.",
+  "strengths": [
+    "Makes small-bump SUP paddle-ups and light-wind wing starts easy",
+    "Pumps smoothly for multiple waves without feeling stiff or rail-locked",
+    "Excels as a single-wing travel foil for 80-95 kg riders"
+  ],
+  "tradeoffs": [
+    "103.5 cm span pairs best with Code Plus or HM carbon mast",
+    "Top speed trails the narrower R-Series in big open-ocean runs"
+  ],
+  "ideal_for": "Downwind SUP, light-wind winging, parawing, and heavier prone surf foilers",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Code%20Foils%201130S%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Code%20Foils%201130S%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/code-1130s.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.greenhatkiteboarding.com/products/code-s-series-front-wings",
+    "photo_alt": "Code Foils 1130S hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

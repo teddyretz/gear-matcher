@@ -1,0 +1,80 @@
+{
+  "id": "ozone-enduro-v4-2026",
+  "slug": "ozone-enduro-v4-2026",
+  "brand": "Ozone",
+  "model": "Enduro V4",
+  "year": 2026,
+  "image": "/kites/ozone-enduro-v4-2026.jpg",
+  "discipline_scores": {
+    "freeride": 94,
+    "big_air": 60,
+    "wave": 40,
+    "foil": 50,
+    "freestyle": 88
+  },
+  "canopy_shape": "open-c",
+  "bar_pressure": "medium",
+  "flying_style": "active",
+  "style_tags": [
+    "freeride",
+    "all-around",
+    "foil-friendly"
+  ],
+  "skill_level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+  ],
+  "teds_pick": false,
+  "aspect_ratio": "medium",
+  "strut_count": 3,
+  "bar_type": "low-v",
+  "aluula": false,
+  "brainchild": false,
+  "turning_speed": "medium",
+  "low_end_power": 7,
+  "depower_range": 9,
+  "relaunch": "easy",
+  "wind_range_low": 9,
+  "wind_range_high": 30,
+  "sizes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14
+  ],
+  "price_new": 1699,
+  "summary": "The Ozone Enduro V4 builds on the beloved V3 freeride platform with updated canopy profiling and refined tip shape for improved turning and slightly better upwind performance.",
+  "best_for": "Freeriders and all-around kiters wanting Ozone's latest versatile platform",
+  "reviews": [],
+  "buy_links": {
+    "new": [
+      {
+        "retailer": "Real Watersports",
+        "url": "https://www.realwatersports.com/search?q=Ozone+Enduro+V4+2026",
+        "price": 1699
+      },
+      {
+        "retailer": "MACkite",
+        "url": "https://www.mackiteboarding.com/search?q=Ozone+Enduro+V4+2026",
+        "price": 1699
+      },
+      {
+        "retailer": "Kite Paddle Surf",
+        "url": "https://www.kitepaddlesurf.com/search?q=Ozone+Enduro+V4+2026",
+        "price": 1699
+      }
+    ],
+    "used": [
+      {
+        "source": "Kiteboarder Classifieds",
+        "url": "https://www.kiteboarder.com/classifieds/?search=Ozone+Enduro+V4"
+      }
+    ]
+  }
+}

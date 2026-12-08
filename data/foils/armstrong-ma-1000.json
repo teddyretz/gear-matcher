@@ -1,0 +1,87 @@
+{
+  "id": "armstrong-ma-1000",
+  "slug": "armstrong-ma-1000",
+  "brand": "Armstrong",
+  "model": "MA 1000",
+  "series": "MA",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Armstrong A+",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 799,
+  "price_complete": 2195,
+  "area_cm2": 1000,
+  "wingspan_cm": 85,
+  "aspect_ratio": 7.23,
+  "chord_cm": 15.2,
+  "profile_thickness": "medium",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 72,
+    "ideal": 85,
+    "max": 93
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 195,
+  "available_sizes_cm2": [
+    625,
+    800,
+    1000,
+    1225,
+    1475,
+    1750
+  ],
+  "stall_speed_kt": 7.8,
+  "top_speed_kt": 24,
+  "pump_glide": 8,
+  "carve_turn": 9,
+  "breach_recovery": 10,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 60,
+    "max": 95
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 88,
+    "wing": 95,
+    "wake": 92,
+    "prone": 92,
+    "downwind": 72,
+    "pump": 62,
+    "parawing": 82
+  },
+  "summary": "All-around 1000 cm² mid-aspect workhorse combining early low-end lift, crisp bank-angle carving, and fast breach recovery across five disciplines.",
+  "strengths": [
+    "True one-wing quiver across wing, prone surf, wake, and kite",
+    "Shrugs off wingtip breaches without dropping out",
+    "Broad speed range from slow takeoff to fast wave drops"
+  ],
+  "tradeoffs": [
+    "Less open-ocean glide than 10+ AR downwind wings",
+    "Premium price point inside the A+ ecosystem"
+  ],
+  "ideal_for": "Intermediate to advanced multi-discipline riders wanting a playful, breach-proof daily driver",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Armstrong%20MA%201000%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Armstrong%20MA%201000%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/armstrong-ma-1000.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.armstrongfoils.com/products/ma-mk-ii-front-foil",
+    "photo_alt": "Armstrong MA 1000 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

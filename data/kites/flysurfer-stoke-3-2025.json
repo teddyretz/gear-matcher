@@ -1,0 +1,74 @@
+{
+  "id": "flysurfer-stoke-3-2025",
+  "slug": "flysurfer-stoke-3-2025",
+  "brand": "Flysurfer",
+  "model": "Stoke 3",
+  "year": 2025,
+  "image": "/kites/flysurfer-stoke-3-2025.jpg",
+  "discipline_scores": {
+    "freeride": 86,
+    "big_air": 30,
+    "wave": 82,
+    "foil": 50,
+    "freestyle": 88
+  },
+  "canopy_shape": "open-c",
+  "bar_pressure": "light",
+  "flying_style": "active",
+  "style_tags": [
+    "freestyle",
+    "wave",
+    "freeride",
+    "open-C",
+    "unhooked"
+  ],
+  "skill_level": [
+    "intermediate",
+    "advanced"
+  ],
+  "teds_pick": false,
+  "aspect_ratio": "medium",
+  "strut_count": 3,
+  "bar_type": "low-v",
+  "aluula": false,
+  "brainchild": false,
+  "turning_speed": "very-fast",
+  "low_end_power": 5,
+  "depower_range": 8,
+  "relaunch": "medium",
+  "wind_range_low": 12,
+  "wind_range_high": 38,
+  "sizes": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14
+  ],
+  "price_new": 1049,
+  "summary": "Flysurfer's 3-strut open-C LEI kite with a 3-stage adjustable bridle: set it to Wave mode for more depower and bar force, Freeride mode for kiteloops and stability, or Freestyle mode for explosive pop and slack. Explosive, responsive, and deeply versatile.",
+  "best_for": "Riders who want one kite that does freestyle, waves, and freeride",
+  "reviews": [],
+  "buy_links": {
+    "new": [
+      {
+        "retailer": "Real Watersports",
+        "url": "https://www.realwatersports.com/search?q=Flysurfer+Stoke+3",
+        "price": 1049
+      },
+      {
+        "retailer": "MACkite",
+        "url": "https://www.mackiteboarding.com/search?q=Flysurfer+Stoke",
+        "price": 1049
+      }
+    ],
+    "used": [
+      {
+        "source": "Kiteboarder Classifieds",
+        "url": "https://www.kiteboarder.com/classifieds/?search=Flysurfer+Stoke"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "duotone-free-sls-1500",
+  "slug": "duotone-free-sls-1500",
+  "brand": "Duotone",
+  "model": "Free SLS 1500",
+  "series": "Free SLS",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Duotone 3BS / D/LAB",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 699,
+  "price_complete": 1599,
+  "area_cm2": 1500,
+  "wingspan_cm": 95,
+  "aspect_ratio": 6,
+  "chord_cm": 19.5,
+  "profile_thickness": "thick",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 75,
+    "ideal": 82,
+    "max": 85
+  },
+  "mast_stiffness_requirement": "standard-alloy-ok",
+  "stabilizer_area_cm2": 230,
+  "available_sizes_cm2": [
+    800,
+    1000,
+    1250,
+    1500,
+    1750,
+    2000
+  ],
+  "stall_speed_kt": 6,
+  "top_speed_kt": 19,
+  "pump_glide": 7,
+  "carve_turn": 8,
+  "breach_recovery": 9,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 70,
+    "max": 115
+  },
+  "skill_levels": [
+    "beginner",
+    "intermediate"
+  ],
+  "discipline_scores": {
+    "kite": 50,
+    "wing": 95,
+    "wake": 92,
+    "prone": 65,
+    "downwind": 55,
+    "pump": 74,
+    "parawing": 65
+  },
+  "summary": "Stable, early-lifting 1500 cm² all-rounder positioned right between beginner ease and sporty mid-aspect carving for wing and wake progression.",
+  "strengths": [
+    "Smooth, predictable lift for learning tacks and gybes",
+    "Plays well with budget-friendly Aero AL 3BS masts",
+    "Wide 800-2000 cm² series makes downsizing seamless"
+  ],
+  "tradeoffs": [
+    "Slower top speed than Glide 2.0 or Carve 2.0",
+    "Not a dedicated open-ocean downwind wing"
+  ],
+  "ideal_for": "Beginner to intermediate wing and wake foilers looking for a reliable progression platform",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Duotone%20Free%20SLS%201500%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Duotone%20Free%20SLS%201500%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/duotone-free-sls-1500.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.houstonkiteboarding.com/products/duotone-free-2-0-front-wing-only",
+    "photo_alt": "Duotone Free SLS 1500 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "sabfoil-medusa-pro-869",
+  "slug": "sabfoil-medusa-pro-869",
+  "brand": "Sabfoil",
+  "model": "Medusa Pro 869",
+  "series": "Medusa Pro",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Sabfoil Kraken",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 749,
+  "price_complete": 2049,
+  "area_cm2": 855,
+  "wingspan_cm": 86.9,
+  "aspect_ratio": 8.84,
+  "chord_cm": 12.6,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 83,
+    "ideal": 93,
+    "max": 103
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 165,
+  "available_sizes_cm2": [
+    669,
+    769,
+    855,
+    969
+  ],
+  "stall_speed_kt": 8.4,
+  "top_speed_kt": 28,
+  "pump_glide": 8,
+  "carve_turn": 9,
+  "breach_recovery": 9,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 60,
+    "max": 95
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 96,
+    "wing": 93,
+    "wake": 76,
+    "prone": 82,
+    "downwind": 72,
+    "pump": 58,
+    "parawing": 80
+  },
+  "summary": "High-acceleration 855 cm² AR 8.84 freestyle and fast-freeride wing engineered for explosive wing-foil jumps and fast kite-foil carving.",
+  "strengths": [
+    "Fast acceleration and high top speed for jumping and kite foiling",
+    "Controlled, locked-in landings after wing freestyle airs",
+    "Italian carbon build quality on Kraken quick-release"
+  ],
+  "tradeoffs": [
+    "Needs decent wind or board speed to lift",
+    "Less low-end surf pump than Razor or Leviathan"
+  ],
+  "ideal_for": "Kite foilers and wing freestylers/freeriders chasing speed and jump pop",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Sabfoil%20Medusa%20Pro%20869%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Sabfoil%20Medusa%20Pro%20869%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/sabfoil-medusa-pro-869.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.silentsports.com/products/sabfoil-wing-medusa-pro-669mm",
+    "photo_alt": "Sabfoil Medusa Pro 869 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

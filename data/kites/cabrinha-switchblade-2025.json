@@ -1,0 +1,126 @@
+{
+  "id": "cabrinha-switchblade-2025",
+  "slug": "cabrinha-switchblade-2025",
+  "brand": "Cabrinha",
+  "model": "Switchblade",
+  "year": 2025,
+  "image": "/kites/cabrinha-switchblade-2025.jpg",
+  "discipline_scores": {
+    "freeride": 94,
+    "big_air": 88,
+    "wave": 32,
+    "foil": 22,
+    "freestyle": 48
+  },
+  "canopy_shape": "bow",
+  "bar_pressure": "heavy",
+  "flying_style": "sheet-and-go",
+  "style_tags": [
+    "freeride",
+    "all-around",
+    "boosting"
+  ],
+  "skill_level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+  ],
+  "teds_pick": false,
+  "aspect_ratio": "medium",
+  "strut_count": 5,
+  "bar_type": "low-v",
+  "aluula": false,
+  "brainchild": false,
+  "turning_speed": "medium",
+  "low_end_power": 7,
+  "depower_range": 8,
+  "relaunch": "easy",
+  "wind_range_low": 10,
+  "wind_range_high": 30,
+  "sizes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14
+  ],
+  "price_new": 1043,
+  "summary": "Cabrinha's legendary all-around kite now in its 20th+ iteration. The Switchblade delivers reliable performance across all conditions with excellent depower and a forgiving power delivery.",
+  "best_for": "All-around freeriding",
+  "reviews": [
+    {
+      "source": "youtube",
+      "reviewer": "Kiteboarding St Petersburg",
+      "channel": "Kiteboarding St Petersburg",
+      "channel_url": "https://www.youtube.com/@KiteboardingStPetersburg",
+      "video_id": "8BdPdQmbskc",
+      "video_title": "2025 Cabrinha Switchblade First Ride",
+      "video_url": "https://www.youtube.com/watch?v=8BdPdQmbskc",
+      "excerpt": "Anthony with kiteboarding St Petersburg and today will be my first day trying the 2025 cabrina switchblade this is the first year that the switchblade has been Incorporated the Apex Material in the into the Leading Edge can't wait to try this one out let's find it about 15 knots right now not super super windy but wind",
+      "verdict": "ons I really like this vers version of the uh 12 M 2025 switchblade it's uh feels very light but predictable and smooth I can feel where the kite is in the sky great for unhooking uh great for hooked in it's a nice balance of it [Applause] all I'm hey hey [Music] hey hey hey hey hey hey he iy hey hey hey hey hey I shff",
+      "summary": "Anthony got his first session on the 2025 12m Switchblade in around 15 knots. He came away impressed by how light and predictable it felt, noting it works well both hooked in and unhooked. The session was short and conditions were light, so it's a first impression rather than a full assessment.",
+      "rating": 4,
+      "full_transcript": "Anthony with kiteboarding St Petersburg and today will be my first day trying the 2025 cabrina switchblade this is the first year that the switchblade has been Incorporated the Apex Material in the into the Leading Edge can't wait to try this one out let's find it about 15 knots right now not super super windy but windy enough get a bar yep said [Music] look how shiny that Leading Edge is I look at hey hey hey hey hey hey [Music] iy hey hey hey hey hey hey hey hey I that was my first backside three in a year it's my ACL injury yeah so my first impressions I really like this vers version of the uh 12 M 2025 switchblade it's uh feels very light but predictable and smooth I can feel where the kite is in the sky great for unhooking uh great for hooked in it's a nice balance of it [Applause] all I'm hey hey [Music] hey hey hey hey hey hey he iy hey hey hey hey hey I shff"
+    }
+  ],
+  "structured_review": {
+    "rating": 4.2,
+    "summary": "The 2025 Switchblade flies light and predictable with smooth power delivery across the wind window. The new Apex material in the leading edge is the main update this year, and on the water it translates to a kite that feels responsive without being twitchy. It works hooked in and unhooked, though one session in 15 knots isn't enough to draw deep conclusions about the full wind range.",
+    "pros": [
+      "Feels lighter in the air than previous versions",
+      "Predictable, smooth power delivery",
+      "Works well both hooked in and unhooked",
+      "New Apex material leading edge is a notable construction upgrade",
+      "Good feedback on kite position throughout the window"
+    ],
+    "cons": [
+      "Only tested in light-to-moderate winds (~15 knots), so high-end performance is unverified here",
+      "Single short session limits depth of conclusions"
+    ],
+    "best_for": "Freeriders who want a reliable all-around kite that works hooked in for boosting and can handle some unhooked riding.",
+    "not_for": "Dedicated wave riders or foilers who need a kite built specifically for those disciplines.",
+    "rec_blurb": "Light, predictable, and balanced. The Switchblade's 2025 update holds up on the water.",
+    "sources": [
+      "Kiteboarding St Petersburg"
+    ],
+    "category_scores": {
+      "boosting": 7.9,
+      "hangtime": 7.6,
+      "looping": 7.3,
+      "confidence": 8,
+      "low_end": 6.3,
+      "freeride": 8,
+      "wave_drift": 3.5
+    },
+    "scorecard_source": "review-inferred"
+  },
+  "buy_links": {
+    "new": [
+      {
+        "retailer": "Real Watersports",
+        "url": "https://www.realwatersports.com/search?q=Cabrinha+Switchblade+2025",
+        "price": 1529
+      },
+      {
+        "retailer": "MACkite",
+        "url": "https://www.mackiteboarding.com/search?q=Cabrinha+Switchblade+2025",
+        "price": 1529
+      },
+      {
+        "retailer": "Kite Paddle Surf",
+        "url": "https://www.kitepaddlesurf.com/search?q=Cabrinha+Switchblade+2025",
+        "price": 1529
+      }
+    ],
+    "used": [
+      {
+        "source": "Kiteboarder Classifieds",
+        "url": "https://www.kiteboarder.com/classifieds/?search=Cabrinha+Switchblade+2025"
+      }
+    ]
+  }
+}

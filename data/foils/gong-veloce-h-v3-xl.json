@@ -1,0 +1,85 @@
+{
+  "id": "gong-veloce-h-v3-xl",
+  "slug": "gong-veloce-h-v3-xl",
+  "brand": "Gong",
+  "model": "Veloce H V3 XL",
+  "series": "Veloce H V3",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Gong V3",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 549,
+  "price_complete": 1499,
+  "area_cm2": 1180,
+  "wingspan_cm": 109,
+  "aspect_ratio": 10.1,
+  "chord_cm": 13.8,
+  "profile_thickness": "thin",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 78,
+    "ideal": 85,
+    "max": 92
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 185,
+  "available_sizes_cm2": [
+    790,
+    960,
+    1180,
+    1420
+  ],
+  "stall_speed_kt": 6.4,
+  "top_speed_kt": 26,
+  "pump_glide": 9,
+  "carve_turn": 8,
+  "breach_recovery": 8,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 72,
+    "max": 108
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 55,
+    "wing": 95,
+    "wake": 68,
+    "prone": 80,
+    "downwind": 94,
+    "pump": 88,
+    "parawing": 94
+  },
+  "summary": "Fast, efficient 1180 cm² (AR 10.1) freeride, light-wind wing, and downwind bump-linking front wing inside the Gong V3 ecosystem.",
+  "strengths": [
+    "Excellent speed-to-glide ratio for light-wind winging and downwind runs",
+    "Direct-to-consumer pricing makes building a multi-wing quiver affordable",
+    "Predictable takeoff with solid upwind drive"
+  ],
+  "tradeoffs": [
+    "109 cm span pairs best with Gong HM carbon mast",
+    "Wider turning radius than Fluid H V3"
+  ],
+  "ideal_for": "Wing freeride, downwind SUP, parawing, and endurance pumping on a budget",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Gong%20Veloce%20H%20V3%20XL%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Gong%20Veloce%20H%20V3%20XL%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/gong-veloce-h-v3-xl.webp",
+    "photo_aspect": "transparent",
+    "photo_source_url": "https://www.gong-galaxy.com/products/gong-foil-front-wing-veloce-h",
+    "photo_alt": "Gong Veloce H V3 XL hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "axis-spitfire-1100",
+  "slug": "axis-spitfire-1100",
+  "brand": "Axis",
+  "model": "Spitfire 1100",
+  "series": "Spitfire",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Axis Black",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 699,
+  "price_complete": 1899,
+  "area_cm2": 1397,
+  "wingspan_cm": 110,
+  "aspect_ratio": 8.66,
+  "chord_cm": 16.2,
+  "profile_thickness": "medium",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 75,
+    "ideal": 82,
+    "max": 86
+  },
+  "mast_stiffness_requirement": "hm-carbon-required",
+  "stabilizer_area_cm2": 185,
+  "available_sizes_cm2": [
+    680,
+    840,
+    960,
+    1099,
+    1250,
+    1397,
+    1525
+  ],
+  "stall_speed_kt": 6.4,
+  "top_speed_kt": 22,
+  "pump_glide": 9,
+  "carve_turn": 8,
+  "breach_recovery": 9,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 75,
+    "max": 118
+  },
+  "skill_levels": [
+    "beginner",
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 55,
+    "wing": 95,
+    "wake": 88,
+    "prone": 82,
+    "downwind": 90,
+    "pump": 88,
+    "parawing": 90
+  },
+  "summary": "Large-span 1397 cm² elliptical wing blending early light-wind lift, forgiving downwind paddle-ups, and clean surf turns for heavier riders.",
+  "strengths": [
+    "Very early takeoff in marginal 10-14 kt wing sessions",
+    "Carves tighter than traditional straight-edge 110 cm wings",
+    "Great bridge between surf feel and downwind glide"
+  ],
+  "tradeoffs": [
+    "110 cm span rewards a Pro Carbon or HM mast",
+    "Too much lift for strong 24+ kt wind sessions"
+  ],
+  "ideal_for": "Heavier wingers, light-wind swell riders, and progressing downwinders",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Axis%20Spitfire%201100%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Axis%20Spitfire%201100%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/axis-spitfire-1100.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://axisfoils.com/products/spitfire-1100",
+    "photo_alt": "Axis Spitfire 1100 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

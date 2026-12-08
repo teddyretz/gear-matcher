@@ -1,0 +1,88 @@
+{
+  "id": "f-one-sk8-1050",
+  "slug": "f-one-sk8-1050",
+  "brand": "F-One",
+  "model": "SK8 1050",
+  "series": "SK8",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "F-One Titan",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 959,
+  "price_complete": 2359,
+  "area_cm2": 1050,
+  "wingspan_cm": 91.5,
+  "aspect_ratio": 8,
+  "chord_cm": 14.5,
+  "profile_thickness": "thin",
+  "construction": "high-modulus-carbon",
+  "recommended_mast_cm": {
+    "min": 75,
+    "ideal": 85,
+    "max": 90
+  },
+  "mast_stiffness_requirement": "carbon-recommended",
+  "stabilizer_area_cm2": 180,
+  "available_sizes_cm2": [
+    550,
+    650,
+    750,
+    850,
+    950,
+    1050,
+    1150
+  ],
+  "stall_speed_kt": 7.3,
+  "top_speed_kt": 24,
+  "pump_glide": 9,
+  "carve_turn": 10,
+  "breach_recovery": 9,
+  "pitch_stability": "balanced",
+  "rider_weight_range_kg": {
+    "min": 68,
+    "max": 102
+  },
+  "skill_levels": [
+    "intermediate",
+    "advanced"
+  ],
+  "discipline_scores": {
+    "kite": 82,
+    "wing": 96,
+    "wake": 88,
+    "prone": 95,
+    "downwind": 84,
+    "pump": 76,
+    "parawing": 88
+  },
+  "summary": "Mid-large 1050 cm² surf-carve daily driver that preserves the playful SK8 turning feel while adding enough area for 80+ kg riders and smaller waves.",
+  "strengths": [
+    "Carves tightly despite 91.5 cm span",
+    "Links mushy knee-to-chest surf cleanly",
+    "Versatile daily driver for 75-95 kg wing wave riders"
+  ],
+  "tradeoffs": [
+    "Slightly less flat-water glide than Eagle or Seven Seas",
+    "Benefits strongly from a carbon mast"
+  ],
+  "ideal_for": "75-95 kg wing wave, prone surf, and wake foilers who want top-tier carving",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=F-One%20SK8%201050%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=F-One%20SK8%201050%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/f-one-sk8-1050.webp",
+    "photo_aspect": "transparent",
+    "photo_source_url": "https://www.realwatersports.com/products/f-one-sk8-v3-hm-carbon-t2-front-wing",
+    "photo_alt": "F-One SK8 1050 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

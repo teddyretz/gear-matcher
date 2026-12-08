@@ -1,0 +1,70 @@
+{
+  "id": "duotone-mono-2026",
+  "slug": "duotone-mono-2026",
+  "brand": "Duotone",
+  "model": "Mono",
+  "year": 2026,
+  "image": "/kites/duotone-mono-2026.jpg",
+  "discipline_scores": {
+    "freeride": 92,
+    "big_air": 30,
+    "wave": 30,
+    "foil": 92,
+    "freestyle": 25
+  },
+  "canopy_shape": "foil",
+  "bar_pressure": "light",
+  "flying_style": "active",
+  "style_tags": [
+    "foil",
+    "freeride",
+    "lightwind",
+    "wave",
+    "travel"
+  ],
+  "skill_level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+  ],
+  "teds_pick": false,
+  "aspect_ratio": "high",
+  "strut_count": 1,
+  "bar_type": "high-y",
+  "aluula": false,
+  "brainchild": false,
+  "turning_speed": "fast",
+  "low_end_power": 8,
+  "depower_range": 8,
+  "relaunch": "easy",
+  "wind_range_low": 7,
+  "wind_range_high": 30,
+  "sizes": [
+    5,
+    7,
+    9,
+    10,
+    12,
+    14,
+    17
+  ],
+  "price_new": 1249,
+  "summary": "Duotone's single-strut lightweight freeride and foil kite. Extraordinary travel convenience, easy relaunch, forgiving for beginners yet quick-turning enough for experienced foilers. Progressive power development with multiple tip tuning options.",
+  "best_for": "Foiling, travel, and light wind versatility",
+  "reviews": [],
+  "buy_links": {
+    "new": [
+      {
+        "retailer": "Real Watersports",
+        "url": "https://www.realwatersports.com/search?q=Duotone+Mono+2026",
+        "price": 1249
+      }
+    ],
+    "used": [
+      {
+        "source": "Kiteboarder Classifieds",
+        "url": "https://www.kiteboarder.com/classifieds/?search=Duotone+Mono"
+      }
+    ]
+  }
+}

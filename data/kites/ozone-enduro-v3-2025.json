@@ -1,0 +1,80 @@
+{
+  "id": "ozone-enduro-v3-2025",
+  "slug": "ozone-enduro-v3-2025",
+  "brand": "Ozone",
+  "model": "Enduro V3",
+  "year": 2025,
+  "image": "/kites/ozone-enduro-v3-2025.jpg",
+  "discipline_scores": {
+    "freeride": 94,
+    "big_air": 60,
+    "wave": 38,
+    "foil": 82,
+    "freestyle": 88
+  },
+  "canopy_shape": "open-c",
+  "bar_pressure": "medium",
+  "flying_style": "active",
+  "style_tags": [
+    "freeride",
+    "all-around",
+    "foil-friendly"
+  ],
+  "skill_level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+  ],
+  "teds_pick": false,
+  "aspect_ratio": "medium",
+  "strut_count": 3,
+  "bar_type": "low-v",
+  "aluula": false,
+  "brainchild": false,
+  "turning_speed": "medium",
+  "low_end_power": 7,
+  "depower_range": 9,
+  "relaunch": "easy",
+  "wind_range_low": 9,
+  "wind_range_high": 30,
+  "sizes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14
+  ],
+  "price_new": 1649,
+  "summary": "The Ozone Enduro V3 is a versatile freeride kite with excellent depower range and predictable handling. Great for twin-tip cruising, foilboarding, and progressing riders.",
+  "best_for": "Freeriders and progressing kiters wanting a forgiving all-around kite",
+  "reviews": [],
+  "buy_links": {
+    "new": [
+      {
+        "retailer": "Real Watersports",
+        "url": "https://www.realwatersports.com/search?q=Ozone+Enduro+V3+2025",
+        "price": 1649
+      },
+      {
+        "retailer": "MACkite",
+        "url": "https://www.mackiteboarding.com/search?q=Ozone+Enduro+V3+2025",
+        "price": 1649
+      },
+      {
+        "retailer": "Kite Paddle Surf",
+        "url": "https://www.kitepaddlesurf.com/search?q=Ozone+Enduro+V3+2025",
+        "price": 1649
+      }
+    ],
+    "used": [
+      {
+        "source": "Kiteboarder Classifieds",
+        "url": "https://www.kiteboarder.com/classifieds/?search=Ozone+Enduro+V3"
+      }
+    ]
+  }
+}

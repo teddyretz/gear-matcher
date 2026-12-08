@@ -1,0 +1,87 @@
+{
+  "id": "north-sonar-sf-1230",
+  "slug": "north-sonar-sf-1230",
+  "brand": "North",
+  "model": "Sonar SF 1230",
+  "series": "Sonar SF",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "North Sonar",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 749,
+  "price_complete": 1949,
+  "area_cm2": 1230,
+  "wingspan_cm": 93.4,
+  "aspect_ratio": 7.1,
+  "chord_cm": 16.5,
+  "profile_thickness": "thick",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 72,
+    "ideal": 80,
+    "max": 85
+  },
+  "mast_stiffness_requirement": "standard-alloy-ok",
+  "stabilizer_area_cm2": 210,
+  "available_sizes_cm2": [
+    530,
+    680,
+    830,
+    930,
+    1080,
+    1230
+  ],
+  "stall_speed_kt": 6.3,
+  "top_speed_kt": 20,
+  "pump_glide": 8,
+  "carve_turn": 9,
+  "breach_recovery": 9,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 72,
+    "max": 112
+  },
+  "skill_levels": [
+    "beginner",
+    "intermediate"
+  ],
+  "discipline_scores": {
+    "kite": 58,
+    "wing": 94,
+    "wake": 95,
+    "prone": 90,
+    "downwind": 72,
+    "pump": 82,
+    "parawing": 75
+  },
+  "summary": "Lifty 1230 cm² surf-and-wake front wing engineered to lift early in tiny waves, boat wakes, and light wind while staying easy to roll.",
+  "strengths": [
+    "Super early takeoff in knee-high surf and small boat wakes",
+    "Compact 93.4 cm span stays nimble and alloy-mast friendly",
+    "Great confidence builder for progressing intermediates"
+  ],
+  "tradeoffs": [
+    "Lower top speed than SF 930 or HA 1050",
+    "Thick section creates extra drag in strong wind"
+  ],
+  "ideal_for": "Small-wave prone surf, wake foiling, and light-wind or heavier wing foilers",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=North%20Sonar%20SF%201230%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=North%20Sonar%20SF%201230%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/north-sonar-sf-1230.webp",
+    "photo_aspect": "transparent",
+    "photo_source_url": "https://northkb.com/products/sonar-sf1230-front-wing",
+    "photo_alt": "North Sonar SF 1230 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}

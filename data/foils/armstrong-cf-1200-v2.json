@@ -1,0 +1,84 @@
+{
+  "id": "armstrong-cf-1200-v2",
+  "slug": "armstrong-cf-1200-v2",
+  "brand": "Armstrong",
+  "model": "CF 1200 V2",
+  "series": "CF V2",
+  "year": 2025,
+  "active": true,
+  "ecosystem": "Armstrong A+",
+  "mast_mount_type": "us-track-90mm",
+  "price_front_wing": 699,
+  "price_complete": 1995,
+  "area_cm2": 1200,
+  "wingspan_cm": 74.6,
+  "aspect_ratio": 4.9,
+  "chord_cm": 19.5,
+  "profile_thickness": "thick",
+  "construction": "carbon",
+  "recommended_mast_cm": {
+    "min": 72,
+    "ideal": 79,
+    "max": 85
+  },
+  "mast_stiffness_requirement": "standard-alloy-ok",
+  "stabilizer_area_cm2": 232,
+  "available_sizes_cm2": [
+    950,
+    1200,
+    1550
+  ],
+  "stall_speed_kt": 6.5,
+  "top_speed_kt": 19,
+  "pump_glide": 6,
+  "carve_turn": 8,
+  "breach_recovery": 9,
+  "pitch_stability": "forgiving",
+  "rider_weight_range_kg": {
+    "min": 55,
+    "max": 95
+  },
+  "skill_levels": [
+    "beginner",
+    "intermediate"
+  ],
+  "discipline_scores": {
+    "kite": 88,
+    "wing": 82,
+    "wake": 92,
+    "prone": 78,
+    "downwind": 35,
+    "pump": 45,
+    "parawing": 55
+  },
+  "summary": "Low-aspect, forgiving carbon front wing engineered for stable early lift across learning kite, wake, surf, and lighter-rider wing sessions.",
+  "strengths": [
+    "Very forgiving low-speed stall behavior",
+    "Predictable pitch stability for first flights",
+    "Recovers cleanly from tip breaches behind a boat or in chop"
+  ],
+  "tradeoffs": [
+    "Limited pump glide compared to mid and high-aspect wings",
+    "Top speed caps earlier when powered up"
+  ],
+  "ideal_for": "Beginner to progressing kite, wake, and lighter-weight wing foilers wanting easy control",
+  "buy_links": [
+    {
+      "retailer": "REAL Watersports",
+      "url": "https://www.realwatersports.com/search?q=Armstrong%20CF%201200%20V2%20foil",
+      "region": "US"
+    },
+    {
+      "retailer": "MACkite Boardsports",
+      "url": "https://www.mackiteboarding.com/search.php?search_query=Armstrong%20CF%201200%20V2%20foil",
+      "region": "US"
+    }
+  ],
+  "media": {
+    "photo_url": "/images/foils/armstrong-cf-1200-v2.webp",
+    "photo_aspect": "studio-light",
+    "photo_source_url": "https://www.armstrongfoils.com/products/cf-v2-front-foil",
+    "photo_alt": "Armstrong CF 1200 V2 hydrofoil front wing",
+    "verified_at": "2026-12-04"
+  }
+}
